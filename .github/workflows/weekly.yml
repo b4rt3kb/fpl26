@@ -3,6 +3,11 @@ on:
   schedule:
     - cron: '17 * * * *'  # UTC; lightweight deadline check, no AI calls
   workflow_dispatch:
+    inputs:
+      hold_until_next_gameweek:
+        description: 'Keep this manual GW decision; resume automatic reports next GW'
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency:
@@ -46,7 +51,20 @@ jobs:
         if: steps.gate.outputs.due == 'true'
         env:
           FPL_ENTRY_ID: ${{ vars.FPL_ENTRY_ID }}
-        run: python weekly_decision.py --entry "$FPL_ENTRY_ID" --seconds 60 --publish-dir gameweeks
+          HOLD_UNTIL_NEXT_GAMEWEEK: ${{ inputs.hold_until_next_gameweek }}
+        run: |
+          hold_flag=()
+          if [ "$HOLD_UNTIL_NEXT_GAMEWEEK" = 'true' ]; then hold_flag=(--hold-until-next-gameweek); fi
+          if python weekly_decision.py --entry "$FPL_ENTRY_ID" --seconds 60 --publish-dir gameweeks "${hold_flag[@]}"; then
+            exit 0
+          else
+            status=$?
+            if [ "$status" -ne 75 ]; then exit "$status"; fi
+          fi
+          echo "FPL inputs changed during the run; refreshing once."
+          bash fetch_data.sh
+          python predict_gw.py --gw "${{ steps.gate.outputs.event }}" --horizon "${{ steps.gate.outputs.horizon }}" --no-squad
+          python weekly_decision.py --entry "$FPL_ENTRY_ID" --seconds 60 --publish-dir gameweeks "${hold_flag[@]}"
       - name: Commit forecasts and gameweek report
         if: steps.gate.outputs.due == 'true'
         run: |

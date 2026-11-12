@@ -4,7 +4,8 @@ An hourly Actions run generates once within 24 hours of the next FPL deadline,
 then once within its final two hours. The committed gameweek recommendation
 report is the checkpoint. A general forecast alone does not suppress decisions.
 Failed generation/commit is retried on the next hourly run.
-Manual dispatch forces a forecast only when an upcoming deadline exists.
+Manual dispatch forces a forecast only when an upcoming deadline exists. A
+manual report may explicitly hold that gameweek until the following deadline.
 No account fetch, private team state, credentials, or notifications are used by
 this gate. The following workflow may publish the user's authorised decisions.
 """
@@ -78,8 +79,12 @@ def load_decision_metadata(directory):
             raise ValueError("Decision checkpoint event disagrees with its GW folder")
         if _utc(report["generated_utc"]) >= _utc(report["deadline"]):
             raise ValueError("Decision checkpoint was generated after its deadline")
+        hold = report.get("hold_until_next_gameweek", False)
+        if not isinstance(hold, bool):
+            raise ValueError("Decision hold flag must be a boolean")
         records.append({"generated_utc": report["generated_utc"], "season": report["season"],
-                        "deadline": report["deadline"], "gameweeks": gameweeks})
+                        "deadline": report["deadline"], "gameweeks": gameweeks,
+                        "hold_until_next_gameweek": hold})
     return records
 
 
@@ -109,6 +114,7 @@ def decide(bootstrap, metadata=(), *, now=None, force=False, horizon=6):
     year = first_deadline.year - int(first_deadline.month < 7)
     season = f"{year}-{(year + 1) % 100:02}"
     generated = []
+    held = False
     for record in metadata:
         if not isinstance(record, dict) or not {"generated_utc", "gameweeks", "season"} <= set(record):
             raise ValueError("Forecast metadata requires generated_utc, gameweeks and season")
@@ -128,6 +134,10 @@ def decide(bootstrap, metadata=(), *, now=None, force=False, horizon=6):
         matching_deadline = "deadline" not in record or _utc(record["deadline"]) == deadline
         if gameweeks[0] == number and record["season"] == season and matching_deadline:
             generated.append(time)
+            hold = record.get("hold_until_next_gameweek", False)
+            if not isinstance(hold, bool):
+                raise ValueError("Decision hold flag must be a boolean")
+            held = held or hold
     latest = max(generated) if generated else None
     result = {"due": False, "event": number,
               "horizon": min(horizon, max(events) - number + 1),
@@ -135,6 +145,8 @@ def decide(bootstrap, metadata=(), *, now=None, force=False, horizon=6):
               "latest_generation": latest.isoformat() if latest else None}
     if force:
         return {**result, "due": True, "reason": "manual_dispatch"}
+    if held:
+        return {**result, "reason": "manual_decision_held_until_next_gameweek"}
     initial, final = deadline - timedelta(hours=24), deadline - timedelta(hours=2)
     if now < initial:
         return {**result, "reason": "outside_deadline_windows"}

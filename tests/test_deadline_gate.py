@@ -59,6 +59,22 @@ class DeadlineGateTests(unittest.TestCase):
         self.assertEqual(result, {"due": False, "event": 0, "horizon": 0,
                                  "reason": "season_finished", "deadline": None, "latest_generation": None})
 
+    def test_manual_hold_skips_remaining_windows_then_resumes_next_gameweek(self):
+        held = {**metadata(DEADLINE-timedelta(days=3)),
+                "deadline": DEADLINE.isoformat(), "hold_until_next_gameweek": True}
+        for hours in (23, 1):
+            result = decide(bootstrap(), [held], now=DEADLINE-timedelta(hours=hours))
+            self.assertFalse(result["due"])
+            self.assertEqual(result["reason"], "manual_decision_held_until_next_gameweek")
+        self.assertTrue(decide(bootstrap(), [held], now=DEADLINE-timedelta(hours=1), force=True)["due"])
+        next_deadline = DEADLINE + timedelta(days=7)
+        result = decide(bootstrap(), [held], now=next_deadline-timedelta(hours=1))
+        self.assertTrue(result["due"])
+        self.assertEqual(result["event"], 8)
+        moved = bootstrap()
+        moved["events"][6]["deadline_time"] = (DEADLINE+timedelta(hours=3)).isoformat()
+        self.assertTrue(decide(moved, [held], now=DEADLINE-timedelta(hours=1))["due"])
+
     def test_end_of_season_horizon_is_capped(self):
         for event, expected in ((36, 3), (37, 2), (38, 1)):
             now = DEADLINE+timedelta(days=7*(event-7))-timedelta(hours=1)

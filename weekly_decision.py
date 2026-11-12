@@ -23,6 +23,10 @@ from team_state import build_team_state, free_transfers_next, atomic_write_json,
 from plan_transfers import plan, refine_plan_lineups
 
 
+class ForecastInputDrift(StateValidationError):
+    """Live FPL inputs changed after the forecast source snapshot."""
+
+
 def next_deadline(bootstrap, now=None):
     now = now or datetime.now(timezone.utc)
     events = [event for event in bootstrap["events"] if parse_timestamp(event["deadline_time"]) > now]
@@ -130,16 +134,16 @@ def validate_current_inputs(fresh, stored, gameweeks=None):
     old = {int(p["id"]): p for p in stored["elements"]}
     new = {int(p["id"]): p for p in fresh["elements"]}
     if set(old) != set(new):
-        raise StateValidationError("Player catalogue changed; refresh data and regenerate forecast")
+        raise ForecastInputDrift("Player catalogue changed; refresh data and regenerate forecast")
     for ident in old:
         changed = [field for field in fields if old[ident].get(field) != new[ident].get(field)]
         if changed:
-            raise StateValidationError(f"Player {ident} changed ({', '.join(changed)}); refresh data and regenerate forecast")
+            raise ForecastInputDrift(f"Player {ident} changed ({', '.join(changed)}); refresh data and regenerate forecast")
     old_events = {int(e["id"]): e["deadline_time"] for e in stored["events"]}
     new_events = {int(e["id"]): e["deadline_time"] for e in fresh["events"]}
     for gw in gameweeks or old_events:
         if old_events.get(gw) != new_events.get(gw):
-            raise StateValidationError(f"GW{gw} deadline changed; refresh data and regenerate forecast")
+            raise ForecastInputDrift(f"GW{gw} deadline changed; refresh data and regenerate forecast")
 
 
 def validate_fixture_schedule(fresh, stored):
@@ -162,7 +166,7 @@ def validate_fixture_schedule(fresh, stored):
             result[values[0]] = tuple(values)
         return result
     if schedule(fresh) != schedule(stored):
-        raise StateValidationError("Fixture schedule changed; refresh data and regenerate forecast")
+        raise ForecastInputDrift("Fixture schedule changed; refresh data and regenerate forecast")
 
 
 def validate_forecast_sources(data_dir, metadata, fresh_bootstrap, fresh_fixtures):
@@ -245,6 +249,7 @@ def public_recommendation(result, state, metadata):
             "deadline_local": parse_timestamp(deadline).astimezone(ZoneInfo("Europe/Warsaw")).strftime("%Y-%m-%d %H:%M %Z"),
             "model": metadata["model"], "forecast_generated_utc": metadata["generated_utc"],
             "public_state_event": state["as_of_event"], "public_state_fetched_utc": state["imported_at"],
+            "hold_until_next_gameweek": result.get("hold_until_next_gameweek", False),
             "transfers": transfers, "chip": step["chip"], "hit_cost": step["hit_cost"],
             "bank_before": state["bank"]/10, "bank_after": step["bank"]/10,
             "free_transfers_before": step["free_transfers_before"],
@@ -291,6 +296,8 @@ def render_public_decision(destination, report):
               f"Net points forecast: **{report['expected_net_points']:.1f}**. Model: `{report['model']}`.", "",
               f"Input: public squad after GW{report['public_state_event']}. Updated: {report['generated_utc']}.", "",
               "[HTML report](decision.html) · [Lineup CSV](lineup.csv) · [Decision data](decision.json)", ""]
+    if report.get("hold_until_next_gameweek"):
+        lines += ["Scheduled refresh is paused for this gameweek. The next automatic decision is for the following gameweek.", ""]
     markdown = "\n".join(lines)
     lineup_rows = []
     for role, rows in (("XI", report["starting_xi"]), ("bench", report["bench"])):
@@ -327,6 +334,8 @@ def main(argv=None):
     parser.add_argument("--expected-gw", type=int)
     parser.add_argument("--seconds", type=float, default=60)
     parser.add_argument("--publish-dir", type=Path, help="Publish a minimal report under GW<number>; keep full state private")
+    parser.add_argument("--hold-until-next-gameweek", action="store_true",
+                        help="Keep this manual report as the sole scheduled decision for its gameweek")
     args = parser.parse_args(argv)
     data = args.data_dir.resolve()
     state, bootstrap, event = fetch_public_state(args.entry, data_dir=data,
@@ -352,7 +361,8 @@ def main(argv=None):
         raise StateValidationError("Deadline passed during planning; no decision will be published")
     result.update(generated_utc=datetime.now(timezone.utc).isoformat(), deadline=event["deadline_time"],
                   forecast_generated_utc=metadata["generated_utc"], public_state_event=state["as_of_event"],
-                  unpublished_edits_known=False, transfers_executed=False)
+                  unpublished_edits_known=False, transfers_executed=False,
+                  hold_until_next_gameweek=args.hold_until_next_gameweek)
     atomic_write_json(output/"decision.json", result)
     atomic_write(output/"decision.html", decision_html(result, state, event["deadline_time"]).encode())
     if args.publish_dir:
@@ -365,4 +375,8 @@ def main(argv=None):
 
 
 if __name__ == "__main__":
-    raise SystemExit(main())
+    try:
+        raise SystemExit(main())
+    except ForecastInputDrift as error:
+        print(f"Forecast inputs changed: {error}", file=sys.stderr)
+        raise SystemExit(75)

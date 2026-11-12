@@ -11,7 +11,8 @@ from team_state import StateValidationError
 from weekly_decision import (reconstructed_free_transfers, fetch_public_state,
                              next_deadline, validate_forecast_for_decision,
                              validate_current_inputs, validate_fixture_schedule,
-                             validate_forecast_sources, publish_decision, render_public_decision)
+                             validate_forecast_sources, publish_decision, render_public_decision,
+                             ForecastInputDrift)
 from test_team_state import sample_account
 
 
@@ -92,10 +93,10 @@ class WeeklyDecisionTests(unittest.TestCase):
                              ("now_cost", 51), ("can_select", False), ("team", 2)):
             changed = deepcopy(fresh)
             changed["elements"][0][field] = value
-            with self.subTest(field=field), self.assertRaisesRegex(StateValidationError, "refresh data"):
+            with self.subTest(field=field), self.assertRaisesRegex(ForecastInputDrift, "refresh data"):
                 validate_current_inputs(changed, stored, [7])
         fresh["events"][0]["deadline_time"] = "2026-10-17T11:00:00Z"
-        with self.assertRaisesRegex(StateValidationError, "deadline changed"):
+        with self.assertRaisesRegex(ForecastInputDrift, "deadline changed"):
             validate_current_inputs(fresh, stored, [7])
 
     def test_schedule_changes_fail_but_scores_do_not_invalidate(self):
@@ -105,7 +106,7 @@ class WeeklyDecisionTests(unittest.TestCase):
         fresh[0].update(finished=True, team_h_score=2, kickoff_time="2026-10-17T12:30:00+00:00")
         validate_fixture_schedule(fresh, fixtures)
         fresh[0]["event"] = 8
-        with self.assertRaisesRegex(StateValidationError, "Fixture schedule changed"):
+        with self.assertRaisesRegex(ForecastInputDrift, "Fixture schedule changed"):
             validate_fixture_schedule(fresh, fixtures)
 
     def test_forecast_source_hash_is_verified_before_live_comparison(self):
