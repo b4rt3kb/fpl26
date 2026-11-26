@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "generated_utc": "2026-11-26T19:03:45.142656+00:00",
+  "season": "2026-27",
+  "gameweek": 12,
+  "gameweeks": [
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "deadline": "2026-11-27T18:30:00Z",
+  "deadline_local": "2026-11-27 19:30 CET",
+  "model": "v0.5-ensemble",
+  "forecast_generated_utc": "2026-11-26T19:03:21.701560+00:00",
+  "public_state_event": 11,
+  "public_state_fetched_utc": "2026-11-26T19:03:22.451215+00:00",
+  "hold_until_next_gameweek": false,
+  "transfers": [
+    {
+      "out": {
+        "id": 481,
+        "name": "Anderson",
+        "position": "MID",
+        "price": 6.2,
+        "selling_price": 6.2
+      },
+      "in": {
+        "id": 480,
+        "name": "Gibbs-White",
+        "position": "MID",
+        "price": 7.8
+      }
+    }
+  ],
+  "chip": null,
+  "hit_cost": 0,
+  "bank_before": 2.5,
+  "bank_after": 0.9,
+  "free_transfers_before": 1,
+  "free_transfers_next": 1,
+  "starting_xi": [
+    {
+      "id": 1,
+      "name": "Raya",
+      "position": "GK",
+      "price": 6.2
+    },
+    {
+      "id": 115,
+      "name": "De Cuyper",
+      "position": "DEF",
+      "price": 5.5
+    },
+    {
+      "id": 4,
+      "name": "Gabriel",
+      "position": "DEF",
+      "price": 8.1
+    },
+    {
+      "id": 112,
+      "name": "Van Hecke",
+      "position": "DEF",
+      "price": 5.2
+    },
+    {
+      "id": 426,
+      "name": "B.Fernandes",
+      "position": "MID",
+      "price": 11.6
+    },
+    {
+      "id": 400,
+      "name": "Doku",
+      "position": "MID",
+      "price": 7.5
+    },
+    {
+      "id": 480,
+      "name": "Gibbs-White",
+      "position": "MID",
+      "price": 7.8
+    },
+    {
+      "id": 40,
+      "name": "Rogers",
+      "position": "MID",
+      "price": 8.3
+    },
+    {
+      "id": 210,
+      "name": "Wharton",
+      "position": "MID",
+      "price": 5.3
+    },
+    {
+      "id": 379,
+      "name": "Isak",
+      "position": "FWD",
+      "price": 9.4
+    },
+    {
+      "id": 166,
+      "name": "N.Jackson",
+      "position": "FWD",
+      "price": 7.3
+    }
+  ],
+  "captain": {
+    "id": 4,
+    "name": "Gabriel",
+    "position": "DEF",
+    "price": 8.1
+  },
+  "vice_captain": {
+    "id": 480,
+    "name": "Gibbs-White",
+    "position": "MID",
+    "price": 7.8
+  },
+  "bench": [
+    {
+      "id": 250,
+      "name": "Leno",
+      "position": "GK",
+      "price": 4.5,
+      "order": 0
+    },
+    {
+      "id": 469,
+      "name": "N.Williams",
+      "position": "DEF",
+      "price": 4.8,
+      "order": 1
+    },
+    {
+      "id": 113,
+      "name": "F.Kadıoğlu",
+      "position": "DEF",
+      "price": 4.3,
+      "order": 2
+    },
+    {
+      "id": 321,
+      "name": "Walle Egeli",
+      "position": "FWD",
+      "price": 4.4,
+      "order": 3
+    }
+  ],
+  "expected_net_points": 56.28
+}
