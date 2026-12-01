@@ -1,0 +1,4461 @@
+{
+  "generated_utc": "2026-12-01T02:10:01.656017+00:00",
+  "data_manifest": {
+    "schema_version": 1,
+    "generated_at": "2026-12-01T02:09:10.636241+00:00",
+    "season": "2026-27",
+    "historical_seasons": [
+      "2023-24",
+      "2024-25",
+      "2025-26"
+    ],
+    "current_source": "official-fpl",
+    "next_gw": 13,
+    "oldest_current_source_at": "2026-12-01T02:08:30.704594+00:00",
+    "coverage": {
+      "latest_finished_gw": 12,
+      "latest_finished_fixture_gw": 12,
+      "current_history_max_gw": 12,
+      "completed_fixture_count": 120,
+      "covered_fixture_sides": 240,
+      "history_rows": 7911
+    },
+    "historical_cleaning": {
+      "2023-24": {
+        "excluded_assistant_manager_rows": 0,
+        "exact_duplicates_removed": 0
+      },
+      "2024-25": {
+        "excluded_assistant_manager_rows": 322,
+        "exact_duplicates_removed": 0
+      },
+      "2025-26": {
+        "excluded_assistant_manager_rows": 0,
+        "exact_duplicates_removed": 10
+      }
+    },
+    "sources": [
+      {
+        "url": "https://fantasy.premierleague.com/api/bootstrap-static/",
+        "fetched_at": "2026-12-01T02:08:30.704594+00:00",
+        "sha256": "40c72551c53e6b25205b83dde416ed3c6b75fe8b193df6d210937ebd3e0f4ff4",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/fixtures/",
+        "fetched_at": "2026-12-01T02:08:30.967659+00:00",
+        "sha256": "42647c6e6e99f636eba62838342730f9e8549f11ca249ab6db90bfe17240f853",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/1/",
+        "fetched_at": "2026-12-01T02:08:31.088092+00:00",
+        "sha256": "c5d081ee33ec06daa35956c638f2e5c5ddc184990ae789448d0c36e05664c539",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/4/",
+        "fetched_at": "2026-12-01T02:08:31.110837+00:00",
+        "sha256": "85c244bc87971fcca3c63cac089c4c01986fda2d77c1dd610284c8c153508020",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/2/",
+        "fetched_at": "2026-12-01T02:08:31.181708+00:00",
+        "sha256": "fbdc3bed7fe86417230996383d3603ff3121c5b4bc6d9f177d2db2b2ffd30fb3",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/3/",
+        "fetched_at": "2026-12-01T02:08:31.211463+00:00",
+        "sha256": "e1ff109ba2a841d58ae3e12c7ad735afe75131fd277271dbadf9c7f95828bf62",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/5/",
+        "fetched_at": "2026-12-01T02:08:31.298502+00:00",
+        "sha256": "379f3296950ee00e4e7fe31f36bf9a6f433e22263f34822f9b672cd9aff14f38",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/6/",
+        "fetched_at": "2026-12-01T02:08:31.327293+00:00",
+        "sha256": "0b663cd2587d492af7e3e7a62908ba7a41fa345ee0bdcb259d808116f6a97e96",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/7/",
+        "fetched_at": "2026-12-01T02:08:31.383673+00:00",
+        "sha256": "ca5c7c59ff8ad6a5ee70c775297aca2c2f4b52f25a112f471d21244619e1a53c",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/10/",
+        "fetched_at": "2026-12-01T02:08:31.416718+00:00",
+        "sha256": "f3c2a2b550924334be6b87b0903cae38d0ecb0235715723f713e72eaf0ea2a48",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/8/",
+        "fetched_at": "2026-12-01T02:08:31.453758+00:00",
+        "sha256": "4430437b53012cfdbe4605c5383964442b5167dfa8fe27c883c6b282b21b4b30",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/9/",
+        "fetched_at": "2026-12-01T02:08:31.500108+00:00",
+        "sha256": "692b5a181afdfb6f0b561172b01f808776096cdb9fef0a01db93569fa5f3666d",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/12/",
+        "fetched_at": "2026-12-01T02:08:31.506371+00:00",
+        "sha256": "5be51d99605fc59049915232a40122945daa07f0f619af61d0b58816f2460473",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/13/",
+        "fetched_at": "2026-12-01T02:08:31.567589+00:00",
+        "sha256": "cb75971238fd79b33339d226903fe77e761ba998d1ad003937e7e9360a89c870",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/11/",
+        "fetched_at": "2026-12-01T02:08:31.624300+00:00",
+        "sha256": "ca056096794adbf16ddbc7a6fecc4c4434f4f273784acaae2ada45bbada8fc67",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/15/",
+        "fetched_at": "2026-12-01T02:08:31.711680+00:00",
+        "sha256": "f6d254310ebc99503519ec2e5d742e4fea68374bdda6a1ed628223990d88d3be",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/14/",
+        "fetched_at": "2026-12-01T02:08:31.720548+00:00",
+        "sha256": "de865d24795ca249f2033430af481033afbf1b2073a0c410780db83181fc4887",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/16/",
+        "fetched_at": "2026-12-01T02:08:31.810397+00:00",
+        "sha256": "7e5edd00b550eb7f8b71a14613df29fabbb54e843aa59168a3d7fd03c070b6d1",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/17/",
+        "fetched_at": "2026-12-01T02:08:31.842674+00:00",
+        "sha256": "ea80fa11e5f14a77dd847e7ef9c2df74e97838b0bd9b6347e19a7c683c62b222",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/19/",
+        "fetched_at": "2026-12-01T02:08:31.924123+00:00",
+        "sha256": "3358cc2c2a14176abbd24df9f633a88e6c7c3d041178b4686075bcbd6ad01323",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/18/",
+        "fetched_at": "2026-12-01T02:08:31.929895+00:00",
+        "sha256": "b1a8a782e9dc6c9241afbf031b4a1705a56546918e86c472ee3c2fd0b4d969d8",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/20/",
+        "fetched_at": "2026-12-01T02:08:32.033546+00:00",
+        "sha256": "bb5d5ce8d038207e92cb3c85d2f969b9501aa2607c25860c3d82d4f5f633c32f",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/22/",
+        "fetched_at": "2026-12-01T02:08:32.122386+00:00",
+        "sha256": "7c5a100be54bd302d799cadd3ea57cdb1d79f8b2218d4fd88a425c09de5cd875",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/25/",
+        "fetched_at": "2026-12-01T02:08:32.126678+00:00",
+        "sha256": "e23b0a955eed2c814bfd8a2917854c28369f27be0b7ef05de704f9ca01ee3039",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/24/",
+        "fetched_at": "2026-12-01T02:08:32.141218+00:00",
+        "sha256": "782e2b945e3305de1252ce8cf03932aa24de66525d46ac8561fd6d34ff52ee17",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/23/",
+        "fetched_at": "2026-12-01T02:08:32.163079+00:00",
+        "sha256": "41059215f248fb1f4100b70d2bf0cdae265efb28d12825d9b3cd8b67f041d1d9",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/27/",
+        "fetched_at": "2026-12-01T02:08:32.240077+00:00",
+        "sha256": "3599feb051bc099eb1df37e0e9cc541c54837774cca730a7aa177f09af248b22",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/31/",
+        "fetched_at": "2026-12-01T02:08:32.243721+00:00",
+        "sha256": "151c1652b5847760de12ed57cdc7fb09d8ceb957d7e05eac2744ecf410e7ad81",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/26/",
+        "fetched_at": "2026-12-01T02:08:32.356727+00:00",
+        "sha256": "0d14588d504870aef0f43840e6bf521f4ec1274780a8dc2b74552893e04b8ee3",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/452/",
+        "fetched_at": "2026-12-01T02:08:32.382554+00:00",
+        "sha256": "11f7e66247edf5f1a672e8cc839f387a99fe63bf88dc301a7c864cac59a1072a",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/557/",
+        "fetched_at": "2026-12-01T02:08:32.435978+00:00",
+        "sha256": "3d7cf1a3e8ffa75e3a6851fa349ba201f270b72ffbf2563c958d9259d2214b25",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/29/",
+        "fetched_at": "2026-12-01T02:08:32.469654+00:00",
+        "sha256": "a19fecfefbee6b6aadafcec265491c4b1037c7dd0765980dc755798a75e31a75",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/30/",
+        "fetched_at": "2026-12-01T02:08:32.556198+00:00",
+        "sha256": "d537f6558a12223bb6acaf66ba2ae419d1abcd65a2344de0fee5fae8cfad9e87",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/32/",
+        "fetched_at": "2026-12-01T02:08:32.606851+00:00",
+        "sha256": "23b060f46f8763768eebc0d7069a0215ce454aa4b9c75da5359dfa0b3381d8f5",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/33/",
+        "fetched_at": "2026-12-01T02:08:32.638705+00:00",
+        "sha256": "ab3323376f6722c5d657bad5e60b73a1ef724747072ca04ac5e2985be06f91a7",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/34/",
+        "fetched_at": "2026-12-01T02:08:32.667073+00:00",
+        "sha256": "c07abec602ab49759c74c61cda339ce5b9a9d61d63bfe58602d26bdd47792bdc",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/35/",
+        "fetched_at": "2026-12-01T02:08:32.765634+00:00",
+        "sha256": "4e4a1c33efbb361d41512420b81f8a376f633fe95422f7cb297b5ccccd7efb50",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/36/",
+        "fetched_at": "2026-12-01T02:08:32.823442+00:00",
+        "sha256": "5f334414a08444b306a7534c2b03d60aecb1bd68aade13b2cd4dbcd22479e5d2",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/37/",
+        "fetched_at": "2026-12-01T02:08:32.838956+00:00",
+        "sha256": "286db31bd50968f1835ca07d038d203584552f11ad0da803f281d0f678e0696e",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/38/",
+        "fetched_at": "2026-12-01T02:08:32.860126+00:00",
+        "sha256": "d9adf85cadfb88391d03152db1238d6b4ef9340b10010f3113c09309c30500de",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/45/",
+        "fetched_at": "2026-12-01T02:08:32.949543+00:00",
+        "sha256": "d1b0e347cbc139334ec26319719246305b3bef0b7148cbce6e031a74efdbaf1f",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/39/",
+        "fetched_at": "2026-12-01T02:08:32.974491+00:00",
+        "sha256": "47d0d013b1fd45de6b97fc51b6598143b116c0c697b293c98d00662209e83d00",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/41/",
+        "fetched_at": "2026-12-01T02:08:33.027596+00:00",
+        "sha256": "bed3f3e874d0f13c450d3253a817f03e60dcdb1fe446c15e6387958a464a2a65",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/44/",
+        "fetched_at": "2026-12-01T02:08:33.046883+00:00",
+        "sha256": "0f8f396af50f6bfbd8e90a981765223ecd5171a657250f5c93e1a308bd3752f1",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/46/",
+        "fetched_at": "2026-12-01T02:08:33.144098+00:00",
+        "sha256": "00ca0b03a321ec08bcc9f11f538c28938440ddec4752a8199016c913d000dd17",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/47/",
+        "fetched_at": "2026-12-01T02:08:33.195183+00:00",
+        "sha256": "a00f774f7d3e7ccfbfe02efa3a704d18e1a76873ab7a55d35442cdb8cc8a3b29",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/48/",
+        "fetched_at": "2026-12-01T02:08:33.237352+00:00",
+        "sha256": "688db42a82a29ddf0528e5f72a574d7c039992fb295c1524567c7c28f2e23690",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/49/",
+        "fetched_at": "2026-12-01T02:08:33.277431+00:00",
+        "sha256": "e5a07d043728dee9e7814d18229a97b86dd3dc33ac4a9cd40c31157f66f86c3e",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/50/",
+        "fetched_at": "2026-12-01T02:08:33.344616+00:00",
+        "sha256": "5d256adba24119d71b829b7fb8e8711e00ea21d2a45be48e22b455f2525a19e8",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/53/",
+        "fetched_at": "2026-12-01T02:08:33.361728+00:00",
+        "sha256": "a7d675e0492c97b6ea50c8e97fecf4ad80c843fcfc0604c259ae3b20404b840b",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/51/",
+        "fetched_at": "2026-12-01T02:08:33.412920+00:00",
+        "sha256": "9e82ed13019175854540a82b9a2429978cc26d54b9549ed66b63511f3b77a26b",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/52/",
+        "fetched_at": "2026-12-01T02:08:33.436662+00:00",
+        "sha256": "502e8b9c267fd5352e7f5b856ee1fbd0bbd781a46c3218fb5e33bbce4aa1c40e",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/54/",
+        "fetched_at": "2026-12-01T02:08:33.537170+00:00",
+        "sha256": "74b78b4f9a2974c799c2991ad795cc59207fdf5719f389d6f6ca9d3ef3200b96",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/55/",
+        "fetched_at": "2026-12-01T02:08:33.554466+00:00",
+        "sha256": "8cb14e5b70bd72e57df5a9ffb436a2ca4d1c8b56240bf476cec39f24a0a2fc69",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/56/",
+        "fetched_at": "2026-12-01T02:08:33.616485+00:00",
+        "sha256": "c9a9d6d5da5926c3d6aaba732731a7ef5a831bae719601deb019b134d54dec9b",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/166/",
+        "fetched_at": "2026-12-01T02:08:33.632625+00:00",
+        "sha256": "1e4a11aa959763a12d402c3ae41702a70e3f487fa5b8db2e87823824eee31aba",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/160/",
+        "fetched_at": "2026-12-01T02:08:33.640168+00:00",
+        "sha256": "48fa018acca5cfc44b2ae0dc3be0b7067bcd64a2fe3da41935572d174bb1420f",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/597/",
+        "fetched_at": "2026-12-01T02:08:33.727444+00:00",
+        "sha256": "4965c88ba69a96d6f6081115a669a58b195e08bd0166fc2e181d68176f02c742",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/582/",
+        "fetched_at": "2026-12-01T02:08:33.760653+00:00",
+        "sha256": "a6e88d89ca73fa363d0a0dec33ef1ca03502cb8a98be6ec8284a69ab94d7cf9c",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/606/",
+        "fetched_at": "2026-12-01T02:08:33.835194+00:00",
+        "sha256": "e42e33825191a3ef35b27a867dbb84ba65bad2716b0844bd2013e7cea1cf930f",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/596/",
+        "fetched_at": "2026-12-01T02:08:33.863040+00:00",
+        "sha256": "e1e292d394e66d654b62c7493c6dd7cd76096f781c9a923438bc6c8e6613a28f",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/607/",
+        "fetched_at": "2026-12-01T02:08:33.929532+00:00",
+        "sha256": "8a4c8e1276c4e073ed245e490a75e7b52c6652bce593a5e858d013d07246c6a7",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/611/",
+        "fetched_at": "2026-12-01T02:08:33.963304+00:00",
+        "sha256": "51fff25a1301165d40fbd71cf4056b26d45e89d34e9a72b30fc95c85a07bbe35",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/618/",
+        "fetched_at": "2026-12-01T02:08:34.038991+00:00",
+        "sha256": "e31087ca95b31355f69187ff29f32a73fa1cd91ea3ea6af9ee33584cbb658139",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/630/",
+        "fetched_at": "2026-12-01T02:08:34.082892+00:00",
+        "sha256": "282ca8a41e9d582964d9da25ecceec2a5053391ca2383ddae035bfa996430307",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/631/",
+        "fetched_at": "2026-12-01T02:08:34.122043+00:00",
+        "sha256": "a683a26ed13427a16d9c7d36708531f8d2eabc54c96fc47066057624a4a538ee",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/57/",
+        "fetched_at": "2026-12-01T02:08:34.168295+00:00",
+        "sha256": "1b83ce14df0cfa142a3d6f7aee5f9651aa2ce7cc1dc8856f042556ff47d5846c",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/667/",
+        "fetched_at": "2026-12-01T02:08:34.214000+00:00",
+        "sha256": "14163657d0b253efc102ed4aba8105ba01a93e0d12de457ba7fbced0519b9cdb",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/672/",
+        "fetched_at": "2026-12-01T02:08:34.247693+00:00",
+        "sha256": "51fe95ee4008c1bcfb346c682a414b60bd81f39ddf2ea08ff65786bc40d9ccb1",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/60/",
+        "fetched_at": "2026-12-01T02:08:34.307946+00:00",
+        "sha256": "589f49ad7caec80a0e230200a1381e981803fc05371fddbfc8b82178b783f227",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/58/",
+        "fetched_at": "2026-12-01T02:08:34.333470+00:00",
+        "sha256": "7e3c329707282eac241062c3f9d6a22bcf5337370732c1aa9a55b3232531a99c",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/59/",
+        "fetched_at": "2026-12-01T02:08:34.366127+00:00",
+        "sha256": "73e1a8bb9e855dcd845d9ba70201dd61542c33091249876ec53d95a18bd2c7b2",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/61/",
+        "fetched_at": "2026-12-01T02:08:34.451122+00:00",
+        "sha256": "000cbaf51c96448692f1f320df0dcbf954caee138cab58df91374a0d91fc2ff8",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/62/",
+        "fetched_at": "2026-12-01T02:08:34.508396+00:00",
+        "sha256": "b923e7a83f9f09c8f9c6dee57e72c14666d1c3bd1aa68e95912da7fd83f688cb",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/63/",
+        "fetched_at": "2026-12-01T02:08:34.528765+00:00",
+        "sha256": "dd46c429b3580e98d825e4cf31ff3c0e2a2bbc4312e0bd8e586c3d624070b87b",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/64/",
+        "fetched_at": "2026-12-01T02:08:34.598322+00:00",
+        "sha256": "840d133e9a132265b178a9c55c18cf03ed7ce582c5862af1f87b8880f66803f4",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/65/",
+        "fetched_at": "2026-12-01T02:08:34.677745+00:00",
+        "sha256": "94638641840a4554a7e8de501508cfe41297c2a9dcdbcc007f5e9e57d108f0f3",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/68/",
+        "fetched_at": "2026-12-01T02:08:34.689375+00:00",
+        "sha256": "31113b28ec260a6b81c68fff6236b32c8e199a0c0c34b52f2ab4523bbbfc6862",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/66/",
+        "fetched_at": "2026-12-01T02:08:34.710134+00:00",
+        "sha256": "e7709a8395993686acb6e8e0cbde239d664b112a98f86c06c84cb4a1a0a7dbf5",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/67/",
+        "fetched_at": "2026-12-01T02:08:34.746996+00:00",
+        "sha256": "b194537e7e9335576897f8635ce60bb840b08c1ddd8a8beff16debc8c464f2df",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/69/",
+        "fetched_at": "2026-12-01T02:08:34.881414+00:00",
+        "sha256": "c856a2184ee2ae0d848dd1de543d4e634bd547346daaad37eeff45d48a4cc8ff",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/70/",
+        "fetched_at": "2026-12-01T02:08:34.886740+00:00",
+        "sha256": "481b0fcb12736456677f4c76d3746f223f334f7a49e29eb9a8ae6296ba9beec8",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/71/",
+        "fetched_at": "2026-12-01T02:08:34.924551+00:00",
+        "sha256": "a3accba9a97db1520e1e4165a0ac283ee1007058234ef88262922d93e5d4781e",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/72/",
+        "fetched_at": "2026-12-01T02:08:34.968053+00:00",
+        "sha256": "93b03ce6c088645e1a69f06d8da4e8c341eb6e05a9190863b182e6b8c4cdfaf1",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/73/",
+        "fetched_at": "2026-12-01T02:08:35.078498+00:00",
+        "sha256": "9939e91c55e74d97c5116237356dda01679fb4a4255267cae5f8db3b5d5d5474",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/74/",
+        "fetched_at": "2026-12-01T02:08:35.112237+00:00",
+        "sha256": "5ae984a1c35b539af89c7d7582c9edaf25c6d757cfb3c73383e77223a9c10013",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/76/",
+        "fetched_at": "2026-12-01T02:08:35.232091+00:00",
+        "sha256": "f3658fc856811ebe4bc8658e42f4394a33d7d1728a6aecdf43ed80d58dd392ff",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/77/",
+        "fetched_at": "2026-12-01T02:08:35.271564+00:00",
+        "sha256": "ec1409372b7d0876f444d3a008653efa52cf8f4cb31552240b2c373ee3dc1962",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/79/",
+        "fetched_at": "2026-12-01T02:08:35.325124+00:00",
+        "sha256": "c3c45123a0a98e497fd7f8ccf6d2281c587e84be97a0d78308394410db6850d3",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/78/",
+        "fetched_at": "2026-12-01T02:08:35.331668+00:00",
+        "sha256": "6862c7a32d650067ba7a499cb99a565afd63e4e97b36f9740aa0db04afc3fefb",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/566/",
+        "fetched_at": "2026-12-01T02:08:35.420412+00:00",
+        "sha256": "1ce71fced8b672763b7c247a3792811bac77e60a18b7dbd6b352b62e01c10448",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/81/",
+        "fetched_at": "2026-12-01T02:08:35.515527+00:00",
+        "sha256": "fd7ad7be5536dff360bae777f4d6cecc9f4266312e7a5649f27473553b4fb60c",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/80/",
+        "fetched_at": "2026-12-01T02:08:35.516434+00:00",
+        "sha256": "e9aa617862bf5f639b495b94a54fbe33f64e6a5979f4475719f3041f69407ead",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/75/",
+        "fetched_at": "2026-12-01T02:08:35.641347+00:00",
+        "sha256": "ea7bd19df380c3b2e06a28328c46fde253e8eba317141d4e052a37352941ca57",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/573/",
+        "fetched_at": "2026-12-01T02:08:35.727076+00:00",
+        "sha256": "3096b781dc6e7eb2e4c743dec4b01e11e433155a739b423369727cbb37c8abd0",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/82/",
+        "fetched_at": "2026-12-01T02:08:35.738055+00:00",
+        "sha256": "87266279c17c542b8056a22f48ce74a37296a372e6d48a19bdf5eea0d0aeb68a",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/615/",
+        "fetched_at": "2026-12-01T02:08:35.741510+00:00",
+        "sha256": "b684798a3a1df62508f3b2bc42ec4a8cb39cb306d6c28860453ef484b5543361",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/84/",
+        "fetched_at": "2026-12-01T02:08:35.865992+00:00",
+        "sha256": "bd78e8a49e40c4b578eea507a54443bcba250d139591bc1ee12aa0440ffe0a1f",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/608/",
+        "fetched_at": "2026-12-01T02:08:35.894473+00:00",
+        "sha256": "04ee3297401cd8f3b4f39e5f6a7400d2a222b6ee685ff43ca5f2bc79a792c57b",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/85/",
+        "fetched_at": "2026-12-01T02:08:35.945282+00:00",
+        "sha256": "94c39463abdcfe7049067d36f0f5e24c1d4c043de84c07acc58de3d0d18c0119",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/83/",
+        "fetched_at": "2026-12-01T02:08:35.950057+00:00",
+        "sha256": "f863d127fb35000879f640f26f981d5480bea62daefffdfb1d2006555afc9d9d",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/86/",
+        "fetched_at": "2026-12-01T02:08:35.960220+00:00",
+        "sha256": "0b05fbbeedab6709af7a663f49a6ee1b99107f6da1c9293ae8e34851af225e01",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/90/",
+        "fetched_at": "2026-12-01T02:08:36.045603+00:00",
+        "sha256": "4cad93479059b7fba30d5d26730e46d655799de36617f9f1d67da7fa436873d8",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/89/",
+        "fetched_at": "2026-12-01T02:08:36.072666+00:00",
+        "sha256": "cc7268f37be51bfefc706996db221124bbc360eb4e8b04d609232bc9073d6d32",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/87/",
+        "fetched_at": "2026-12-01T02:08:36.099953+00:00",
+        "sha256": "4a0b18c18b198a0cdc7acf7b0bfdcebf201eb25e70b4e45bdc006bdf95b1d4ce",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/88/",
+        "fetched_at": "2026-12-01T02:08:36.142147+00:00",
+        "sha256": "2737374462b75e550f37060ba3f4ee6487d5fd8886b48cd64d1790bbe18d46cb",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/94/",
+        "fetched_at": "2026-12-01T02:08:36.210110+00:00",
+        "sha256": "56037c67d39d4f748cfb8737bab17b6c84369ebec5fee5dceae213561d29ae7e",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/93/",
+        "fetched_at": "2026-12-01T02:08:36.222748+00:00",
+        "sha256": "c2bf318f1e6283db7254b29c649cdb73a31892862bef921c7862b7054c68a386",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/92/",
+        "fetched_at": "2026-12-01T02:08:36.266186+00:00",
+        "sha256": "7f0ffc44c8813f2540637c380b6378698bd43710b2c910d44accef58231cc4a7",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/97/",
+        "fetched_at": "2026-12-01T02:08:36.315269+00:00",
+        "sha256": "0e299f1a5578378c8c602c191b8316cf69fde0e3cfbf9a78c64b82b9318f01db",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/98/",
+        "fetched_at": "2026-12-01T02:08:36.350277+00:00",
+        "sha256": "5457e0861db514226ed582fb11c10a26133ec6c5ab6a962b5615e33ce9da3f7f",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/95/",
+        "fetched_at": "2026-12-01T02:08:36.380538+00:00",
+        "sha256": "576db72269544c175298b5eb26cb246491a1b5b1e01def5160d10c3652a8f7af",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/96/",
+        "fetched_at": "2026-12-01T02:08:36.413399+00:00",
+        "sha256": "d403a891bccb7afda46cbf1f63aaa7ef6263ca2afb8c67f8e933a84289793448",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/102/",
+        "fetched_at": "2026-12-01T02:08:36.467099+00:00",
+        "sha256": "95c8539bc4db593b021985f91cbf4352c35d5a302fd1de55356cf533b9f17a12",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/103/",
+        "fetched_at": "2026-12-01T02:08:36.504265+00:00",
+        "sha256": "443f57f1bd2cc9949c829aad9223b9e1e65eaa367603d6694ed280e9f8bbe250",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/99/",
+        "fetched_at": "2026-12-01T02:08:36.525191+00:00",
+        "sha256": "ab42b70cafc90b7cc5f9e16cfc1daa770e2849820bba24891c4ddd740f2281c3",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/100/",
+        "fetched_at": "2026-12-01T02:08:36.564499+00:00",
+        "sha256": "457280f5a07a8d963846bd5f036348e3b41ff059b23b0c56214546087d4d5917",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/106/",
+        "fetched_at": "2026-12-01T02:08:36.595381+00:00",
+        "sha256": "01bf8b7f7d43bd19e52d6ad75cb1399decfde89d7ecdb065022a1c1444ef543c",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/105/",
+        "fetched_at": "2026-12-01T02:08:36.665074+00:00",
+        "sha256": "4dad2ccd44d3622740c716ecb7883bcf71065eea0f7f77c5c0e83803f57fbae1",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/565/",
+        "fetched_at": "2026-12-01T02:08:36.688009+00:00",
+        "sha256": "165ef4092c05f8d18021011acfab9f205b42a3ff0ff6d2aac07cd4ecee8cbefb",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/107/",
+        "fetched_at": "2026-12-01T02:08:36.730381+00:00",
+        "sha256": "6d8f3687424c2b521ab0a513bc92e1327e44b656eb65f5215911388190c1f842",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/108/",
+        "fetched_at": "2026-12-01T02:08:36.761633+00:00",
+        "sha256": "465280efbea0328271b7d0b951bdd17642191e0adca84c5f03f480a9777ea72c",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/657/",
+        "fetched_at": "2026-12-01T02:08:36.884973+00:00",
+        "sha256": "a483638e594868fea09cb0d15449b2316fe3ee8954be4fc70b61b339073de51d",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/620/",
+        "fetched_at": "2026-12-01T02:08:36.886739+00:00",
+        "sha256": "169376957355de4cf08958f1f8ba8210440bb33af38d2eb002de11733cb5c1d4",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/661/",
+        "fetched_at": "2026-12-01T02:08:36.955846+00:00",
+        "sha256": "b03bb84564f54b3f30f613d00e74282fc07e740d6ca9e512eec7001309aeaaa0",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/660/",
+        "fetched_at": "2026-12-01T02:08:36.972402+00:00",
+        "sha256": "bb39e674d02524e7813670945f1947d13f98a4b3202115cc2362b747444f7eb3",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/109/",
+        "fetched_at": "2026-12-01T02:08:36.973353+00:00",
+        "sha256": "0eabb32be7090ca18dda6265a291309b5f756754639579dba9ea0488b96949ad",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/115/",
+        "fetched_at": "2026-12-01T02:08:37.061494+00:00",
+        "sha256": "955298c98bb7f9e2c4c13bd0c67197f6e65798ca3c24ee01bb8788edf14e11e8",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/111/",
+        "fetched_at": "2026-12-01T02:08:37.103574+00:00",
+        "sha256": "518ce0657a820c642b322d9849d72e77f7722dafee7403af095078b040afa206",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/114/",
+        "fetched_at": "2026-12-01T02:08:37.166114+00:00",
+        "sha256": "e31d4ab844b16e88cc42813b28412cdc041a04d4f33e7824a66c71a0449b1d4b",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/113/",
+        "fetched_at": "2026-12-01T02:08:37.213627+00:00",
+        "sha256": "b6c0c89ddfda1ec31562b57b458111f2e4507a2e04b7e167ceefdb6a40a01c47",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/117/",
+        "fetched_at": "2026-12-01T02:08:37.295091+00:00",
+        "sha256": "0ab2ba3c334e6ea2a56dfc21528e0b9efd5f9d1c6749a0a0618b8a936bf5379e",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/119/",
+        "fetched_at": "2026-12-01T02:08:37.304022+00:00",
+        "sha256": "d17d676567fd75d5d4ee5c56ce737944b95456775686f8baa875555a87fb5eff",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/116/",
+        "fetched_at": "2026-12-01T02:08:37.349576+00:00",
+        "sha256": "8459084a5f71834d8c648947ff2913f5f4b6e3022e7003d64c34d2b9daa29dda",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/118/",
+        "fetched_at": "2026-12-01T02:08:37.396545+00:00",
+        "sha256": "71fe68051abaa95efd1e18c9a3e514a24a35ac87702c166d269a567a1f4798a4",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/121/",
+        "fetched_at": "2026-12-01T02:08:37.401090+00:00",
+        "sha256": "e094962282dc127be4f093f61504a93932b92a70b4ef52186a3450b13abf87fc",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/122/",
+        "fetched_at": "2026-12-01T02:08:37.439359+00:00",
+        "sha256": "9086a63caba4534c4ee513912a4c46a3727d91aed5f74bd390dcd0bc8b06b1a5",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/123/",
+        "fetched_at": "2026-12-01T02:08:37.494152+00:00",
+        "sha256": "1ddf5b8c04cd15db01d47c98a66924381f2baec5c5ce71a3be28cc6bc0334cc4",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/124/",
+        "fetched_at": "2026-12-01T02:08:37.494970+00:00",
+        "sha256": "7f134bcef74c558eff131ee4e0c4aea3bc36e34f103f1c5312da3dfb9a6622b9",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/120/",
+        "fetched_at": "2026-12-01T02:08:37.499344+00:00",
+        "sha256": "dbd2380fe61015528b4d6b4a6596cb2f1527c7495f3d3d6a82a921e0d358f38b",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/125/",
+        "fetched_at": "2026-12-01T02:08:37.567977+00:00",
+        "sha256": "aca805d528f2e538fdcf9356294f08db8078fc32d9f97f535477adbd1333a53e",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/127/",
+        "fetched_at": "2026-12-01T02:08:37.600136+00:00",
+        "sha256": "0a8316b8ba3096300164734ce1851b5f9af95a01be01272084f23804b1cb8c63",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/126/",
+        "fetched_at": "2026-12-01T02:08:37.699337+00:00",
+        "sha256": "1fd354e46a64be2e630f2ac6a36a1aa47109bd6bc1740fde50590a74e324cfcc",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/128/",
+        "fetched_at": "2026-12-01T02:08:37.713608+00:00",
+        "sha256": "8cfbb59adfe4a098bd81be03d0c4ed9450eebbe66922418ca99f75bc6efd824e",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/129/",
+        "fetched_at": "2026-12-01T02:08:37.761528+00:00",
+        "sha256": "14e074eed8e730231d1d94d91bc5fac828bbffa7c0c6adc70de69e4e64dea4f3",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/133/",
+        "fetched_at": "2026-12-01T02:08:37.798476+00:00",
+        "sha256": "edc779d3c9d26dfd098301dc917aa9844781707273f38b76faeb80ee8da4c08d",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/130/",
+        "fetched_at": "2026-12-01T02:08:37.811637+00:00",
+        "sha256": "27e6950ec7c1be9bdf6fb0b2c25cd1444108e860bc33d17c98ab6d8675892ee7",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/132/",
+        "fetched_at": "2026-12-01T02:08:37.934400+00:00",
+        "sha256": "d5fa80278acf934765a50f4df0f23248dedada302023f63d80f1a4223fd704c5",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/137/",
+        "fetched_at": "2026-12-01T02:08:38.023255+00:00",
+        "sha256": "6d0226d5e72e5158a65beda7b4575e6aee92692629ca8b792d60250eebbd9824",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/134/",
+        "fetched_at": "2026-12-01T02:08:37.971021+00:00",
+        "sha256": "a10bbe5a720571825b7c5271ebcdbc268cd0bb226f2da4499120d5511d28ed1a",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/135/",
+        "fetched_at": "2026-12-01T02:08:37.992552+00:00",
+        "sha256": "547a252ee6bd1722f82894fdcf561d172d3caab97b52d0baa696a19a2fc981c9",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/504/",
+        "fetched_at": "2026-12-01T02:08:38.260970+00:00",
+        "sha256": "1f63e0ca10050a5bcd3b4f8e3b63b771d6866216dc4695c19155d7bb5a71a181",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/138/",
+        "fetched_at": "2026-12-01T02:08:38.264688+00:00",
+        "sha256": "7d7527e6a8d89712624d7b60ae76c4ba6f308f0fb382c651f6817e23451d14c6",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/328/",
+        "fetched_at": "2026-12-01T02:08:38.380674+00:00",
+        "sha256": "3abaf45bcf7c30286d51aafef9da39eefec96133cf98e3b94f0c925dc45f29c0",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/139/",
+        "fetched_at": "2026-12-01T02:08:38.383994+00:00",
+        "sha256": "79e4d53d6f4a975ae477dbac5033585417947de6acf2addc874812735c697a79",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/600/",
+        "fetched_at": "2026-12-01T02:08:38.460168+00:00",
+        "sha256": "903a733d0b826df78d24d86fa56ce397071c81a5fc477a09e365cb7e901fc549",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/594/",
+        "fetched_at": "2026-12-01T02:08:38.463663+00:00",
+        "sha256": "5d77e0f6ea362c5033c68ad9c784d8eb1241ce6a36ca9920f70cd555e7e61d5a",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/605/",
+        "fetched_at": "2026-12-01T02:08:38.466685+00:00",
+        "sha256": "faa05edd8e77382981d96723e3f90b8a944e2c42c36868f40144d02a97cf3217",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/639/",
+        "fetched_at": "2026-12-01T02:08:38.555028+00:00",
+        "sha256": "5ffd64ac401d5c31e7dda693902a950767e2765133fc24ae902296196d5eba44",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/614/",
+        "fetched_at": "2026-12-01T02:08:38.574572+00:00",
+        "sha256": "244fb253586f8e563279b17761ee57dd1a48696559c3996806953fc3c456eb65",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/652/",
+        "fetched_at": "2026-12-01T02:08:38.671523+00:00",
+        "sha256": "203be4c836cdc9f13bb3bea72585d137cd987a91e8230f1e33828cbff809194f",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/28/",
+        "fetched_at": "2026-12-01T02:08:38.755498+00:00",
+        "sha256": "9ac3f39014e098d1e3c0fd112d0013cab13c41a4a9b3d1fa1140fceee4edcde9",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/624/",
+        "fetched_at": "2026-12-01T02:08:38.731248+00:00",
+        "sha256": "d2da68680ee6ee1463b4e88cc81167d4b18d7139b64be861bc52873e8c10ad54",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/40/",
+        "fetched_at": "2026-12-01T02:08:38.845285+00:00",
+        "sha256": "cb3f5eab21070857a3495e498bc6710ff8623c41a69f1b774d3e7f765ceb0350",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/658/",
+        "fetched_at": "2026-12-01T02:08:38.839266+00:00",
+        "sha256": "77fdf13792eab1e67731f0ac0abd0027fe5ebc5b797c26560b251dc34eecf2ff",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/101/",
+        "fetched_at": "2026-12-01T02:08:38.995864+00:00",
+        "sha256": "b2ca50bfa1f57ecbe1fa0cc2ea2c5aa18ca829fc400daf1620d2b2efdd603225",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/141/",
+        "fetched_at": "2026-12-01T02:08:39.047941+00:00",
+        "sha256": "939bacc2df0aa06f0d475cdbcdf9befc782f4f1cb2b3a362228770c8d3fbe32d",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/140/",
+        "fetched_at": "2026-12-01T02:08:39.054271+00:00",
+        "sha256": "d35b4a5cd92f1b44b2c88de85b108f71860f168613d353c6ef4108df12b1cfd9",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/136/",
+        "fetched_at": "2026-12-01T02:08:39.056840+00:00",
+        "sha256": "5f1b52378cb546e61392b9b6a8535e52cfb94d588e13827e35f3f603e5a5db84",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/145/",
+        "fetched_at": "2026-12-01T02:08:39.176765+00:00",
+        "sha256": "a0f66cea1214a3cd34c9fde0c5bd6bc3cf9426a6af1662c3889c3b6a073c452d",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/142/",
+        "fetched_at": "2026-12-01T02:08:39.210372+00:00",
+        "sha256": "f3b642b74769d926db12c2b5b01a453aa807e936a2d18572271bc150d98c3e70",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/143/",
+        "fetched_at": "2026-12-01T02:08:39.262027+00:00",
+        "sha256": "791b24ef8b122d162e99d4ccb1d54aed910985631e8bc01e5445f0ac3588c995",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/144/",
+        "fetched_at": "2026-12-01T02:08:39.283920+00:00",
+        "sha256": "ed61e35f4903c1498d458bc21b6db55d34f98349426652d36eb8f38e6605c9ee",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/148/",
+        "fetched_at": "2026-12-01T02:08:39.416109+00:00",
+        "sha256": "f8c1d1c935f63bc42c7e0ac5c0dfaa780d639875cc2f7369a480a7cc212827aa",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/146/",
+        "fetched_at": "2026-12-01T02:08:39.429492+00:00",
+        "sha256": "db5e1ffb3cedc5ba0c215a14c96e1468ae1dba927e20aaef757cc6380ed99229",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/149/",
+        "fetched_at": "2026-12-01T02:08:39.458993+00:00",
+        "sha256": "99982d81a0c7ea1696d4f1a93640c6016f78e41080ff91ac51dfe967d8d39bf9",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/150/",
+        "fetched_at": "2026-12-01T02:08:39.483050+00:00",
+        "sha256": "2f2dbf35c15ecdbd405f7f092e26d57fb09bbed0c0b71ae773aa296be15bc093",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/151/",
+        "fetched_at": "2026-12-01T02:08:39.544552+00:00",
+        "sha256": "4654255796de4620173334ea1ad89ccf63a29f0ff1a6a360cd941c3cf3f170ce",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/154/",
+        "fetched_at": "2026-12-01T02:08:39.552170+00:00",
+        "sha256": "0f6c24d93a588ec49b2cbd882e8e8261ff0df307c636d6ae4eea4913269d1870",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/152/",
+        "fetched_at": "2026-12-01T02:08:39.640591+00:00",
+        "sha256": "0451248463d23fa0ce449fac5c44078f7421486a978d2398b5c9c1b2ea81633a",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/158/",
+        "fetched_at": "2026-12-01T02:08:39.772328+00:00",
+        "sha256": "eed46121b335780649860789c0ac4a0cdbd545560e6f3d9ee44201f535778b84",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/157/",
+        "fetched_at": "2026-12-01T02:08:39.807881+00:00",
+        "sha256": "362fc9c3fd4f514e6d1de9c41c489a3a352b398119e655a611ac0c4e0bca9f0c",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/156/",
+        "fetched_at": "2026-12-01T02:08:39.922522+00:00",
+        "sha256": "68ce173b31f6e5d661303fbc8dd6fdc033d2083a9b8cf84a95b2394b7f7dd700",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/159/",
+        "fetched_at": "2026-12-01T02:08:39.927499+00:00",
+        "sha256": "a9b42d7fc14637745a4199401a22ab0888f66d7b1cf23140072f14124b0ec255",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/161/",
+        "fetched_at": "2026-12-01T02:08:39.974108+00:00",
+        "sha256": "a29cf1f82eabf1f72aa7d8be6da2dadb248a57104db9b6cfed5bc9d646770f7e",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/165/",
+        "fetched_at": "2026-12-01T02:08:40.140422+00:00",
+        "sha256": "d7691c59e7702bb5eae2f9f68f5b86dce532814c88b49fa255733d7da6780572",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/164/",
+        "fetched_at": "2026-12-01T02:08:40.195635+00:00",
+        "sha256": "7ab98217cfb7a9986563ca38abfbdb7438ac8ee5c8dc8b2f67a42fb71901d838",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/168/",
+        "fetched_at": "2026-12-01T02:08:40.199101+00:00",
+        "sha256": "a95453c04842a0d63281767e3e5915b082a71f302db1b81fe88eda8635df50a8",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/163/",
+        "fetched_at": "2026-12-01T02:08:40.214160+00:00",
+        "sha256": "c54ba295cc47706ccda832f0d8fe77996073f105f17a5a425e06c6867a6fe166",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/169/",
+        "fetched_at": "2026-12-01T02:08:40.420136+00:00",
+        "sha256": "134fc2ebd2a24720518063272a9ef0b082f7ade542c23f9816dc213a4f1d14b4",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/560/",
+        "fetched_at": "2026-12-01T02:08:40.426506+00:00",
+        "sha256": "36a9e433b1a28aa2b882f2b1d5358b694bb1d7e5c196a2ef52beef5e3276843c",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/170/",
+        "fetched_at": "2026-12-01T02:08:40.427447+00:00",
+        "sha256": "1e6e800c664f01409c73120541bf3d7e6dba6f26e7483a7c954b42f914be6a3b",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/200/",
+        "fetched_at": "2026-12-01T02:08:40.435529+00:00",
+        "sha256": "0226448329c90394e0baf7ff7810fe202423db5cb913d9e5d7b93afcc118e9d7",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/568/",
+        "fetched_at": "2026-12-01T02:08:40.628488+00:00",
+        "sha256": "88c314a83ae8b5a90fc10f8457936730abb93175c51f5fd25f2667bc69a09141",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/561/",
+        "fetched_at": "2026-12-01T02:08:40.627498+00:00",
+        "sha256": "cfd50f7336460c89b5b9e205309e79393a8ec2383898110940da23395ee8f496",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/583/",
+        "fetched_at": "2026-12-01T02:08:40.638055+00:00",
+        "sha256": "338e57cc20130185fc537710bbe34eb1706dfd7048e7ecaf4c7e966f0ab4a3c8",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/662/",
+        "fetched_at": "2026-12-01T02:08:40.643116+00:00",
+        "sha256": "2b57e8788cb259a9e81a9798c2cef17cce3dd3b6058aae1199f8928a3d372304",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/670/",
+        "fetched_at": "2026-12-01T02:08:40.824322+00:00",
+        "sha256": "dd76091b36bf50bb9feb7f7e0f654ede50b0490a181abd9039f5c242cc91ea8f",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/669/",
+        "fetched_at": "2026-12-01T02:08:40.838606+00:00",
+        "sha256": "460a691b5402114afc2dee15e64e671fc564d8c574185a8bcf3bdb178466b09c",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/91/",
+        "fetched_at": "2026-12-01T02:08:40.843692+00:00",
+        "sha256": "2677edf1804ebe8a0b2aa563a6018347db1db91a1fffcba3130fe2c1653ed5b4",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/104/",
+        "fetched_at": "2026-12-01T02:08:40.869981+00:00",
+        "sha256": "b98fe5602c31226d2e669fc23330441be6e021951c58c18369716592f5f8561e",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/171/",
+        "fetched_at": "2026-12-01T02:08:40.925661+00:00",
+        "sha256": "0c7c7e7b0b29c95cdb4c59b84fa234abea038e66b18400a0502cd22599c9873a",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/173/",
+        "fetched_at": "2026-12-01T02:08:40.961513+00:00",
+        "sha256": "e39bb771135a25576e457c6f1d6c09d341696322c56f95adacfda012238cb895",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/172/",
+        "fetched_at": "2026-12-01T02:08:41.035461+00:00",
+        "sha256": "dbb4c1acedc78be708520051ebe7af22a7f22f5f431b8d79e9500f39e89bb2b9",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/174/",
+        "fetched_at": "2026-12-01T02:08:41.136003+00:00",
+        "sha256": "d3cdf0e4f3a660bd80b96f1e335c08c14ce68df28190c16e5a2779e7ee30ac79",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/110/",
+        "fetched_at": "2026-12-01T02:08:41.147478+00:00",
+        "sha256": "76c7c8932753b441fd7e865f870e061a0664c90b5dd2b01d20df3b1ba1ce1d7d",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/175/",
+        "fetched_at": "2026-12-01T02:08:41.204057+00:00",
+        "sha256": "f6374489daa1feb72bd439dde8dd1c4d8599d817eb072244a58fadb1fa2a837e",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/176/",
+        "fetched_at": "2026-12-01T02:08:41.245869+00:00",
+        "sha256": "c78c02e6fef5581bce49441ef6e4ae475211f39cddae02e9a4ebf01d7d1844d4",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/179/",
+        "fetched_at": "2026-12-01T02:08:41.402091+00:00",
+        "sha256": "ab4c42f877294421f23db29034b4f68e6a436553e082eea60f9345f701b78ea1",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/178/",
+        "fetched_at": "2026-12-01T02:08:41.364260+00:00",
+        "sha256": "a03d166f646b892bccdc0c218d3cd265245a20b70ea27700e7963785f76eccfa",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/180/",
+        "fetched_at": "2026-12-01T02:08:41.450980+00:00",
+        "sha256": "ebe9a3c32b48d052a93b6d02785de6562397f06eb93e85d2c159ee45ba8fdb84",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/177/",
+        "fetched_at": "2026-12-01T02:08:41.351832+00:00",
+        "sha256": "99eada52fd2c2e9b9a593a58a0f87e6b059898142a32a76124f3cb736c696265",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/183/",
+        "fetched_at": "2026-12-01T02:08:41.679324+00:00",
+        "sha256": "1c6b6d465508045c9e2a7c14720f8559249c20ca221ea77c04745b4e8a330bfb",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/184/",
+        "fetched_at": "2026-12-01T02:08:41.681283+00:00",
+        "sha256": "f9f0522978c38c2074caa2b5a9a3dbabfdbf82aba45e0cb1477aa65e845e0e32",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/185/",
+        "fetched_at": "2026-12-01T02:08:41.765558+00:00",
+        "sha256": "08b57fb1ed0a68a9d2264bc0aa853e3d24aa16b8f5537a03768b2c8aa0f06159",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/186/",
+        "fetched_at": "2026-12-01T02:08:41.772477+00:00",
+        "sha256": "1cb1d322923f889a59d95699580d024f733569aaabaac799c56e6685db140cc2",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/182/",
+        "fetched_at": "2026-12-01T02:08:41.789288+00:00",
+        "sha256": "9952b37c14b77024cfbcaf56f59805f473deec01f2d31c18d765b1f109cc3258",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/181/",
+        "fetched_at": "2026-12-01T02:08:41.831951+00:00",
+        "sha256": "eaf1f2a4aacef74b40d34baab7f73441d36e62fbdc126a7e870145511e6ea303",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/187/",
+        "fetched_at": "2026-12-01T02:08:41.877779+00:00",
+        "sha256": "244c1cb1b1c9209e6d33ff5168eacdab09bcda8b53ebedd26040a8afe06d1653",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/189/",
+        "fetched_at": "2026-12-01T02:08:41.880103+00:00",
+        "sha256": "f51e5c352e7810e60cc4294f4f20cfe23f53e9596f95aebf0e220adfda516128",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/188/",
+        "fetched_at": "2026-12-01T02:08:41.896686+00:00",
+        "sha256": "c916d86655add62ff0d9231b14a863c301dc89d43bc88d381d9b17f7c690ccc4",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/190/",
+        "fetched_at": "2026-12-01T02:08:41.928194+00:00",
+        "sha256": "f9057da88798a326e9c6e3b23857b5e6c89716c0cf56b222b3426c44badd1622",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/194/",
+        "fetched_at": "2026-12-01T02:08:42.046616+00:00",
+        "sha256": "693f8d91272d622877b3cf417e0aa2caa8cbbbd86990982f7e529657f396fd59",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/193/",
+        "fetched_at": "2026-12-01T02:08:42.106667+00:00",
+        "sha256": "59017c6ff1e86866d69ef68faa83c9b1285a6adc8b22ed83414be81dec0d1af3",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/191/",
+        "fetched_at": "2026-12-01T02:08:42.157621+00:00",
+        "sha256": "c5d242686ee2a8f31750d25ba5a3889e7923208cefb18b91f3333189bdb800c3",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/195/",
+        "fetched_at": "2026-12-01T02:08:42.158609+00:00",
+        "sha256": "e67174564b0ebc016e75ceebd5c4158b89223ac9b309b92cf2ae26db182a5fcb",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/192/",
+        "fetched_at": "2026-12-01T02:08:42.175287+00:00",
+        "sha256": "45c42a76c61cc79b56471f7f3ff033fa1dfe89593494c8ffc7fc72845183e545",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/575/",
+        "fetched_at": "2026-12-01T02:08:42.267753+00:00",
+        "sha256": "f291a7b4d2cc9264e6bcb2dfce1f56b54b5b1f0718879c81898f2fe4c6ff9f0f",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/196/",
+        "fetched_at": "2026-12-01T02:08:42.350162+00:00",
+        "sha256": "1bec6d069f24f3a5f05697b4fe4b95a7b01c93291379ff0b1b7c96d356441a09",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/197/",
+        "fetched_at": "2026-12-01T02:08:42.368703+00:00",
+        "sha256": "be757e45f520585972aac11568b19aeea7057909fc2fee4728266bfe7782f220",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/492/",
+        "fetched_at": "2026-12-01T02:08:42.374608+00:00",
+        "sha256": "30024a4ed30435e3026c448c8bfdb0c416ef6ad4d34ea46ca3ec4680a63114cc",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/584/",
+        "fetched_at": "2026-12-01T02:08:42.470527+00:00",
+        "sha256": "61674a46cf8588de115f5ebd8c581f94d82eeecd3cec0cb8b8543fac4d19c1e1",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/599/",
+        "fetched_at": "2026-12-01T02:08:42.546216+00:00",
+        "sha256": "fe5259f514736ead36e1f136391aac0a3849f96ad7639ab3d1d8c60112b1eeca",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/623/",
+        "fetched_at": "2026-12-01T02:08:42.565586+00:00",
+        "sha256": "05694df8e916f334463193598bf2db0c9691a258a2773d214e1164a34d9d96ef",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/655/",
+        "fetched_at": "2026-12-01T02:08:42.582520+00:00",
+        "sha256": "b37cdb2377b8ca7a807883f7c15eec04b00bf56d4b696d6920f433935da2f283",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/656/",
+        "fetched_at": "2026-12-01T02:08:42.584169+00:00",
+        "sha256": "73d1e901e0bbf3843bd076709405f62bd43ad57d729cb99e4d573eede4079761",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/42/",
+        "fetched_at": "2026-12-01T02:08:42.642454+00:00",
+        "sha256": "78bb36b46f3799edf0edb642305611b4e50dc9682a52b3f3050fe6cda33d849e",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/198/",
+        "fetched_at": "2026-12-01T02:08:42.669542+00:00",
+        "sha256": "a31d78fe691f56e54cd09852be16c83059bcb73a2d46e92e27080f6a07012123",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/199/",
+        "fetched_at": "2026-12-01T02:08:42.699097+00:00",
+        "sha256": "56e788fbc5a4604dd554ea80114024a0d78ab863f83ac7eab9bdd1c55db3e315",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/202/",
+        "fetched_at": "2026-12-01T02:08:42.736371+00:00",
+        "sha256": "9b0643cf2179000012465ad479e6b944c238aded7f9aecea792c07e6971ad208",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/153/",
+        "fetched_at": "2026-12-01T02:08:42.765592+00:00",
+        "sha256": "f73af74cbe164f3196ad1fa2071e8e1b61ec20064a17973f667845b5f8100427",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/203/",
+        "fetched_at": "2026-12-01T02:08:42.781123+00:00",
+        "sha256": "dcd3fde1a7112b7985e66a13366a6bb8494e0a47ba0e491f6eefa040d0259708",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/204/",
+        "fetched_at": "2026-12-01T02:08:42.785516+00:00",
+        "sha256": "8ba217fc10dea093873f56b50037497154737161a383be8b068ddb964f8a62c1",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/206/",
+        "fetched_at": "2026-12-01T02:08:42.854551+00:00",
+        "sha256": "306d806777884c9e36f4bfc4619053b8d4672771fccb5a3fe80b4d372491c4c6",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/208/",
+        "fetched_at": "2026-12-01T02:08:42.909079+00:00",
+        "sha256": "f309e88c2d1b98f7b4191d22f528f22a2197de1e7fdcec7c56e0bdd878d2fc54",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/205/",
+        "fetched_at": "2026-12-01T02:08:42.937073+00:00",
+        "sha256": "9b17112c5cb132e14aaf28e8cda8ee342efe369c8870452edf08d26cb340bf2b",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/207/",
+        "fetched_at": "2026-12-01T02:08:42.980235+00:00",
+        "sha256": "ed1296507fe61cbb553607b13a2153d80f9125cab0de80377049958e2a70742b",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/211/",
+        "fetched_at": "2026-12-01T02:08:43.005945+00:00",
+        "sha256": "0ae40e315a86536722cca482c479a9ed260bf32376c765de72f843f4e09e996c",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/212/",
+        "fetched_at": "2026-12-01T02:08:43.019997+00:00",
+        "sha256": "9633e77286f41a3791f0810e4c92ff05f0194722a0a6cb486037ee6cb79e5ac6",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/210/",
+        "fetched_at": "2026-12-01T02:08:43.034549+00:00",
+        "sha256": "59feba1233c08aa65fde83efdfa6fc4050cc429956a59fbc437a9c0caee1727f",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/213/",
+        "fetched_at": "2026-12-01T02:08:43.093910+00:00",
+        "sha256": "205694fa1bf20bb459467a21537a1787146553cc308e34e1c5cae0b448fff8fc",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/214/",
+        "fetched_at": "2026-12-01T02:08:43.111356+00:00",
+        "sha256": "a23574ff9788b4eefc6c8b107d0a45cda90cda885b2136bcab22213b390603cc",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/215/",
+        "fetched_at": "2026-12-01T02:08:43.171741+00:00",
+        "sha256": "81243b4fb9b3b0b10e3a421dd4d62aa6aac8b89bc95763684a92a85ed73ffaf5",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/216/",
+        "fetched_at": "2026-12-01T02:08:43.235106+00:00",
+        "sha256": "6ddb4b1c45320bfc09a899d43443c368fa746d4a55e827b670001913d9f57dd2",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/219/",
+        "fetched_at": "2026-12-01T02:08:43.265209+00:00",
+        "sha256": "ed005954c611a7c0ba8e6997402c671222319f7a5e7d402e151c9f7d1e6556da",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/217/",
+        "fetched_at": "2026-12-01T02:08:43.292702+00:00",
+        "sha256": "7e48669eb0c685d1f2432d412449227de5ce1a8d053726dc81261904d9830d7b",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/218/",
+        "fetched_at": "2026-12-01T02:08:43.316298+00:00",
+        "sha256": "4e3a47b4eaa8c5696d10b0fa8f1ecaee964809370b6467d5a2d3e98914deb678",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/220/",
+        "fetched_at": "2026-12-01T02:08:43.320225+00:00",
+        "sha256": "3b241f0c4be470e41c2422d9cdfcfc4c9c4d609f5a270e4a3a0e9ffee2e80dc5",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/221/",
+        "fetched_at": "2026-12-01T02:08:43.478687+00:00",
+        "sha256": "29274aded293c5da1828436761007e9713c4fc5a998d27925fed411fb0edf236",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/223/",
+        "fetched_at": "2026-12-01T02:08:43.537733+00:00",
+        "sha256": "84398b6412465429cfe122ff8f689db0b726e362159e2636bc50be3f0bb2d57b",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/222/",
+        "fetched_at": "2026-12-01T02:08:43.542961+00:00",
+        "sha256": "7b59f1393983fa0334bd6cc0c1f9e42876e3db24ce018989062368ab54590a94",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/225/",
+        "fetched_at": "2026-12-01T02:08:43.692412+00:00",
+        "sha256": "d67ec9c549c257fd821cf7dd3a6c450104807a28bbfb1820ffb0f79e6bc7f4bc",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/224/",
+        "fetched_at": "2026-12-01T02:08:43.593711+00:00",
+        "sha256": "4805fea445b223ac08605687cd17922446be5d8ae61f1875f3069d77fdcddd60",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/241/",
+        "fetched_at": "2026-12-01T02:08:43.848034+00:00",
+        "sha256": "e23e647eadb613330cea558842698f1e73c81b80a93f89b65170f3d897759c30",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/555/",
+        "fetched_at": "2026-12-01T02:08:44.003051+00:00",
+        "sha256": "ce309a09ac76d326393bd8ac7dc8be76193851fe8cb9dea210aad0a98503f0d0",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/577/",
+        "fetched_at": "2026-12-01T02:08:44.004141+00:00",
+        "sha256": "ececf56dcb2fa1f0bd6c6263578f66548e63ddb443bfe753f0f224734cd2ade3",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/588/",
+        "fetched_at": "2026-12-01T02:08:44.009104+00:00",
+        "sha256": "2967db0253ea905de38a2381373c2c12d002516fb9c316f793c0095f45969d6d",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/595/",
+        "fetched_at": "2026-12-01T02:08:44.048562+00:00",
+        "sha256": "01d4b5ced9de34801721449a74b713231e33ce4637dc2b9666f65c7e280f6e10",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/633/",
+        "fetched_at": "2026-12-01T02:08:44.203532+00:00",
+        "sha256": "6fb192a2278ae796976701b290f8a3b22b4ac2f4ceee647f605dd108bcd25342",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/643/",
+        "fetched_at": "2026-12-01T02:08:44.206927+00:00",
+        "sha256": "901b916ab39c652004a12fb112d2a8a4056da7c8b0a3eae166f55b9972588a3f",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/647/",
+        "fetched_at": "2026-12-01T02:08:44.252447+00:00",
+        "sha256": "764dd1faecef112cfc65bce424044c768d78bc99eee30327d349c394e6484c54",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/209/",
+        "fetched_at": "2026-12-01T02:08:44.291944+00:00",
+        "sha256": "19cbaf59f55e24185a91860c55978a4b6773a5af7cf7f62db84e453230511034",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/226/",
+        "fetched_at": "2026-12-01T02:08:44.338772+00:00",
+        "sha256": "f4db05a42e8ef57196474f73a56a3a443a0733937f86a6416fbd330ac513eeac",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/644/",
+        "fetched_at": "2026-12-01T02:08:44.375961+00:00",
+        "sha256": "9756886aa7f042b99722205413435907d6cd52f26bb452bdcc26965aca6b5491",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/21/",
+        "fetched_at": "2026-12-01T02:08:44.400214+00:00",
+        "sha256": "e0010c9585a76f4139db5161d8be56c0eb5aaf1680a9214b089ee359d4971638",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/229/",
+        "fetched_at": "2026-12-01T02:08:44.461817+00:00",
+        "sha256": "9932e7a24991dbe574a1a3c065ccdd804fd4f23d02fdd78ca0ff308683d56f77",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/230/",
+        "fetched_at": "2026-12-01T02:08:44.499163+00:00",
+        "sha256": "bdd08d45915614cda6cb8cbad838beda33b766b6df40e12a03d3e724391d9a36",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/227/",
+        "fetched_at": "2026-12-01T02:08:44.512108+00:00",
+        "sha256": "6e6e53f6bcd83fc08461b3d7201b1b5ac6385571fd79587824c83f2edf7acc6b",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/228/",
+        "fetched_at": "2026-12-01T02:08:44.601234+00:00",
+        "sha256": "f061a6992d4648e3565249a38e4d6ad3935b64b33b215cd6e5d051e8006975f8",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/231/",
+        "fetched_at": "2026-12-01T02:08:44.674274+00:00",
+        "sha256": "fb1c6355ca7bd4432917c9595d40092f13f254b69a341f15c6d3f7bc5daac37f",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/232/",
+        "fetched_at": "2026-12-01T02:08:44.693680+00:00",
+        "sha256": "56c55b3274e6adfeb3a3b48506232951938a49440e105f8fd2df99618daface3",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/233/",
+        "fetched_at": "2026-12-01T02:08:44.712111+00:00",
+        "sha256": "bf254390dab93a273b86debdf06cee1c726b135255164412f833c91d9edd0fc5",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/236/",
+        "fetched_at": "2026-12-01T02:08:44.819414+00:00",
+        "sha256": "6001a403d4c1cb6d45bde6e4d96af6f902457d523bd526715c51def5ee6f83f3",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/234/",
+        "fetched_at": "2026-12-01T02:08:44.830734+00:00",
+        "sha256": "85ef35147df808e77f10530ea83f8ae889d55179e916f5cf4804cfccdba20b55",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/235/",
+        "fetched_at": "2026-12-01T02:08:44.900466+00:00",
+        "sha256": "705f8e7282300c37b4302e9cc76f1d057a1e1614a433c72cdb990271416fe1c8",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/238/",
+        "fetched_at": "2026-12-01T02:08:44.912562+00:00",
+        "sha256": "e5103de60dda66861e55484769866cd8323e4bcf1a15e7cf27543335bcbd9681",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/242/",
+        "fetched_at": "2026-12-01T02:08:44.915478+00:00",
+        "sha256": "a526a2bbaa4da49164b4cd0d6b3e9c4f19948d4af3a980adb6a99cc909263585",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/239/",
+        "fetched_at": "2026-12-01T02:08:44.916446+00:00",
+        "sha256": "29f3a38716bf26e5fd42301647a9e3d5b043971be60d60357fc5ca7392513484",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/243/",
+        "fetched_at": "2026-12-01T02:08:44.989776+00:00",
+        "sha256": "3c6f131e31e2291630678630eff4ac714330ddf558dcfe6881f3a2789fc7ce6e",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/244/",
+        "fetched_at": "2026-12-01T02:08:45.031853+00:00",
+        "sha256": "221657219d6a2545b9da39252d01b0a5a57cffa9b1ec7eb36a6c2dbcd88fd01c",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/245/",
+        "fetched_at": "2026-12-01T02:08:45.113611+00:00",
+        "sha256": "5ab68da5f0732c1c89727ab5f480607536af8a798ac3350ea8f684361493ff9a",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/247/",
+        "fetched_at": "2026-12-01T02:08:45.188382+00:00",
+        "sha256": "357b4b57b153aba2019220d6c9552ac52c6e2f4b5c64f6c75cc6ec7dbc88e677",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/249/",
+        "fetched_at": "2026-12-01T02:08:45.203062+00:00",
+        "sha256": "f95d7ffcc0172b9698ab89066424499ab0cd06abde56bf6ac0ac27f5ee777970",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/248/",
+        "fetched_at": "2026-12-01T02:08:45.239909+00:00",
+        "sha256": "156b2d2c22c6694a56aee82fb447a8d9bbfd0ce48700765bee5b1ae317b05ee5",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/250/",
+        "fetched_at": "2026-12-01T02:08:45.323575+00:00",
+        "sha256": "c63e783763cfe76e69206f8e8574001bfd3e001668e1b7f73dcc437d54c6ed12",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/649/",
+        "fetched_at": "2026-12-01T02:08:45.407116+00:00",
+        "sha256": "5a33171494912613c32625c59dca172c881b34322ecdfdc132886cc6ba84597b",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/654/",
+        "fetched_at": "2026-12-01T02:08:45.402151+00:00",
+        "sha256": "0cb9c023c2dc96b65b801fdaa0cf766f3a27ff59aef8c5a3b3ada23c8c6cbe34",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/246/",
+        "fetched_at": "2026-12-01T02:08:45.471289+00:00",
+        "sha256": "f8f64810ad0465a2bea10a79a2c75f9925023d96d9cf49d7d6de87ccab2f859b",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/251/",
+        "fetched_at": "2026-12-01T02:08:45.539074+00:00",
+        "sha256": "5c734f79a757ddc656b2f4f77ce77a0a6da6f00870d7924812f0cd16f330293a",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/252/",
+        "fetched_at": "2026-12-01T02:08:45.783047+00:00",
+        "sha256": "44e9edb8070f2c432de1307d07028b8217f4dec36e54763f76c1c23120c83ea0",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/253/",
+        "fetched_at": "2026-12-01T02:08:45.851370+00:00",
+        "sha256": "20f639eefb99c25e3805a8d453345f9035dc6f152e6f689e72c0b21054ea9493",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/255/",
+        "fetched_at": "2026-12-01T02:08:45.856401+00:00",
+        "sha256": "3fe973d93dcf178bdabf0b0287bc54ed724c8f7ba92edddad44c34b2c2c9da5f",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/254/",
+        "fetched_at": "2026-12-01T02:08:45.943341+00:00",
+        "sha256": "c084b27b2b6222a34ba13df870d484510479d0b783d8032612ff789896c809f6",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/256/",
+        "fetched_at": "2026-12-01T02:08:45.980831+00:00",
+        "sha256": "5bb6d6374becc21647d9003adba6e6c2b68b6eeca6624bef8d19a7271ede6960",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/258/",
+        "fetched_at": "2026-12-01T02:08:46.047112+00:00",
+        "sha256": "880806925918908cb976a28a60772c7837b600806c762c9b715746350bd5b7ac",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/257/",
+        "fetched_at": "2026-12-01T02:08:46.056269+00:00",
+        "sha256": "0ac6a344ad6471918a01333173c0b0fe8231e2031bfd989d246acf11f7daee4e",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/261/",
+        "fetched_at": "2026-12-01T02:08:46.145156+00:00",
+        "sha256": "a8249be3b9bdd3d5e72b4d112244f563ebb6106d68a26ea7465589f17ccbd3ed",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/262/",
+        "fetched_at": "2026-12-01T02:08:46.208946+00:00",
+        "sha256": "fc532e7caf23ba4f7b4dac93b8a2bd01a9c94e85b84a6763662cb9606690d123",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/263/",
+        "fetched_at": "2026-12-01T02:08:46.249072+00:00",
+        "sha256": "885241ad65258a82ce0b36756c54be3321d43930f0229256eb9ac95c4d7a2e80",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/265/",
+        "fetched_at": "2026-12-01T02:08:46.356539+00:00",
+        "sha256": "68ebb5bba59bd30c6d49e1b003e71043d77c668fb407464bf9c3197ea325298d",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/266/",
+        "fetched_at": "2026-12-01T02:08:46.577588+00:00",
+        "sha256": "e82b752966352a4f7ad032119aa4331a71d666a313041e6f2e6160017b201c75",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/264/",
+        "fetched_at": "2026-12-01T02:08:46.269841+00:00",
+        "sha256": "3ab5f71264f15e2cb0646d531dcaecda53891ddcbefb9511c239b9637b38e00a",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/268/",
+        "fetched_at": "2026-12-01T02:08:46.772953+00:00",
+        "sha256": "fda9b2d3ed3aa806eb85df062a6fa61d4009c98ba175d4e72cccea802b7a7ca7",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/269/",
+        "fetched_at": "2026-12-01T02:08:46.871023+00:00",
+        "sha256": "d710c5a9991f6a9bbaeea611b1d9c433141bbcc5a96686dacc1bd4498c31aec1",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/270/",
+        "fetched_at": "2026-12-01T02:08:46.877370+00:00",
+        "sha256": "707ad59a71392b04b7bdce7aae37658d973857c51351863a35734e296970549a",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/271/",
+        "fetched_at": "2026-12-01T02:08:46.881699+00:00",
+        "sha256": "42a44194ce0d0433a503f6770f9e90f4a1ba794134cd349cbe559f6346a129d0",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/272/",
+        "fetched_at": "2026-12-01T02:08:46.976464+00:00",
+        "sha256": "ced65016c2080241c75414d79f9d58890e1229131d947117bc920644573bd68a",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/569/",
+        "fetched_at": "2026-12-01T02:08:47.077504+00:00",
+        "sha256": "ed2671da9b082198d05ff33d727b2a4abd0ecb5b28aabaae0ab1e328f384d43c",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/570/",
+        "fetched_at": "2026-12-01T02:08:47.078458+00:00",
+        "sha256": "35732d904497685577908d53491d366e8dbbf61a3e8099e364c0199561d84291",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/610/",
+        "fetched_at": "2026-12-01T02:08:47.103444+00:00",
+        "sha256": "024867f0c8b8606895194e19c4226f35a99f35b3751a68071d85b8f378c32d39",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/580/",
+        "fetched_at": "2026-12-01T02:08:47.126488+00:00",
+        "sha256": "b87188dcc3f73979c9c31a71a40ed37a94666ac5740dcc01749415957dae51b3",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/635/",
+        "fetched_at": "2026-12-01T02:08:47.251576+00:00",
+        "sha256": "2d0dc7d1f04dacbbcf39132988579dd6ea9f04dc68a8a1128031735b03f75a59",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/636/",
+        "fetched_at": "2026-12-01T02:08:47.253171+00:00",
+        "sha256": "54136b6ab5629caa40c83627294ca84b78dc5183d5e17fb90454f2cbe928c81b",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/626/",
+        "fetched_at": "2026-12-01T02:08:47.255935+00:00",
+        "sha256": "9fc36774144971160ebda6004b15083aa552b3b399f2d7c587706e800f793aa2",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/240/",
+        "fetched_at": "2026-12-01T02:08:47.365304+00:00",
+        "sha256": "e02a498e693c995e1b9f3638f009d07686fabbe74c0b383b1a62a8237e2e774e",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/650/",
+        "fetched_at": "2026-12-01T02:08:47.414866+00:00",
+        "sha256": "66090368ef70cc2a5834e672dca2b878a24827da028ebfdd5c41772514a1a1cc",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/674/",
+        "fetched_at": "2026-12-01T02:08:47.457609+00:00",
+        "sha256": "ca48d756b86f8295806ecd22009004704b8d1cc2e005687e84cfe2998824d700",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/273/",
+        "fetched_at": "2026-12-01T02:08:47.488567+00:00",
+        "sha256": "30bd6a91957aa0d6955d81633f955e19c21956042fb1dfcff621208f97a25bb7",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/275/",
+        "fetched_at": "2026-12-01T02:08:47.528893+00:00",
+        "sha256": "4c46652be40e4306a591c812130f742993011d8fecef795e479b76d03a225e38",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/274/",
+        "fetched_at": "2026-12-01T02:08:47.495430+00:00",
+        "sha256": "546edd277388fe951dbdbad5633441349b994b7a1c3522a6eb3558e03b5f8cb2",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/276/",
+        "fetched_at": "2026-12-01T02:08:47.609990+00:00",
+        "sha256": "c42e46eb5e881deaa82b76005683c4bc7410823eb7e91ed0a8d3b02185f6a202",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/277/",
+        "fetched_at": "2026-12-01T02:08:47.641265+00:00",
+        "sha256": "d2055a7c69bc858d62d1be66829ffc592aa044f4ff5452dd7e8c7cdb44511a4b",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/279/",
+        "fetched_at": "2026-12-01T02:08:47.912731+00:00",
+        "sha256": "a647478d4d31bab84335cf21eb42070848b01bcc41b002735a5b11d71027f71b",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/281/",
+        "fetched_at": "2026-12-01T02:08:48.029481+00:00",
+        "sha256": "d8607a413d3409f0a6ad3d0c0c2814c71e856716eacafb2a3e8be4939e41c3a9",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/282/",
+        "fetched_at": "2026-12-01T02:08:48.027256+00:00",
+        "sha256": "59d7ca18188e331d71f6c8b47c514b4934717fd7d68ca9c1fd60c31176347f0c",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/280/",
+        "fetched_at": "2026-12-01T02:08:48.018777+00:00",
+        "sha256": "1106fe9592e00ea821e358c3bc06d6f65b18a508a91f12154112ff5f2af5169e",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/278/",
+        "fetched_at": "2026-12-01T02:08:48.055407+00:00",
+        "sha256": "3a69dcdb1da4491b9d5bc688b0a4104ca450959f2be1be7d72b015b1566ba141",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/286/",
+        "fetched_at": "2026-12-01T02:08:48.159597+00:00",
+        "sha256": "86710a40277085b9c025e4d9b5f1e3fec248b943c4ac34eee67106a17edf900b",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/283/",
+        "fetched_at": "2026-12-01T02:08:48.139330+00:00",
+        "sha256": "41b9440b617bbd65dc22322b8ed3586afc4f82bd2fb20b979ab5750f98b2ca26",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/284/",
+        "fetched_at": "2026-12-01T02:08:48.257348+00:00",
+        "sha256": "53a8e86426f28c34a47ec3b69f460870ce8a92742029e287c384c6ffc0fa7e40",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/285/",
+        "fetched_at": "2026-12-01T02:08:48.273693+00:00",
+        "sha256": "a61f451f1b26249d38da4be2664c7720ff41f515daf3945b307397a3be9ab22e",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/289/",
+        "fetched_at": "2026-12-01T02:08:48.379461+00:00",
+        "sha256": "4deb4fb352b2c83f08633ce90d29c6ab3ad38dcf715cd9fa5881c1ae6055cef8",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/287/",
+        "fetched_at": "2026-12-01T02:08:48.346616+00:00",
+        "sha256": "115c0db4a474ddb89e1a84934ed3ab59cb5f137f3012d2c593bbeb61832eabc8",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/288/",
+        "fetched_at": "2026-12-01T02:08:48.420235+00:00",
+        "sha256": "7edd5e91740a9905e59191733a3c39e31f0b9d617869e1d3a24f76152e2373e3",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/290/",
+        "fetched_at": "2026-12-01T02:08:48.455684+00:00",
+        "sha256": "011f1fdc5bc72de69ccae249e68f29f23a13430ce6242b19cc22d2bba4ca91ed",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/294/",
+        "fetched_at": "2026-12-01T02:08:48.635482+00:00",
+        "sha256": "befed60c31ca4fb3acf9ef5ee94f48d08ea4f70ddce2728062c62dca555216a9",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/293/",
+        "fetched_at": "2026-12-01T02:08:48.640208+00:00",
+        "sha256": "830c3fe5a9cea38233575c9740ec2b5a958bf4efc676a174a27040e1a174e65a",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/295/",
+        "fetched_at": "2026-12-01T02:08:48.726964+00:00",
+        "sha256": "a4e1739c9fe9ecb533fa927d4b91747bd8ca6be72eac91ff40b1d0c657dd836b",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/291/",
+        "fetched_at": "2026-12-01T02:08:48.746139+00:00",
+        "sha256": "31ccb56ada21f32a0296a4e9cb3fb1a5b4e4d5f39a849b748c43524b294a97c3",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/292/",
+        "fetched_at": "2026-12-01T02:08:48.748044+00:00",
+        "sha256": "5a3ed9e1ba89531578845bbdb51d7ac0f1cc09821acbe9d3ea5cc75ca805dcd2",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/296/",
+        "fetched_at": "2026-12-01T02:08:48.775691+00:00",
+        "sha256": "05e5633356129cc0044c59e6381bcf1f9e345cbfb47dfba46ea8dc60174ec51a",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/297/",
+        "fetched_at": "2026-12-01T02:08:48.824148+00:00",
+        "sha256": "c04d5e804544b88592b2bdec9813a5e232a60e348860a0a8e89eb4fb5fc5e98c",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/299/",
+        "fetched_at": "2026-12-01T02:08:48.834601+00:00",
+        "sha256": "ec54250d221c052a95e2228936960cc57d4d8fa52b9017760785db182d63488f",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/298/",
+        "fetched_at": "2026-12-01T02:08:48.839544+00:00",
+        "sha256": "a5a741434f6577db88d10ca5d7360160b294182cffe4b84baed029e1f06bf027",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/556/",
+        "fetched_at": "2026-12-01T02:08:48.917088+00:00",
+        "sha256": "70e0971b228ef8f5db0cd96ba9af9cde271263ff64984503227146ac7c705801",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/340/",
+        "fetched_at": "2026-12-01T02:08:48.940718+00:00",
+        "sha256": "a1b5e877a88005d019309b3ce6fa3a13b501ba3bb069f0024566d55684e856da",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/563/",
+        "fetched_at": "2026-12-01T02:08:48.932507+00:00",
+        "sha256": "facfa977a9b0c1086e2a136ed5e2d0b8d130cc9ea0936e9b7dcecb41b31e0492",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/572/",
+        "fetched_at": "2026-12-01T02:08:48.927987+00:00",
+        "sha256": "2b675a9adb6b8f16c8af56adb26517a641a6f12cff50dc818a9655d3f1cb59ac",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/574/",
+        "fetched_at": "2026-12-01T02:08:49.122003+00:00",
+        "sha256": "d07c7e1f64e8f458c891bc6beb36ad088912c069e37bad976239e374945e4a93",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/576/",
+        "fetched_at": "2026-12-01T02:08:49.125621+00:00",
+        "sha256": "f058f161d523fec8fb96b6cce56876fde801b3b7471686d746268604049dfd9b",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/585/",
+        "fetched_at": "2026-12-01T02:08:49.119357+00:00",
+        "sha256": "8d858d686405b3b775b7e4a0ed30ff5f0f5e4e7ac874e6b879c709882be7e7d2",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/586/",
+        "fetched_at": "2026-12-01T02:08:49.232077+00:00",
+        "sha256": "639d71fde2e448da3cf7d27f02f4aaf96d3605ff659a2bf6d61ac26bd734e031",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/617/",
+        "fetched_at": "2026-12-01T02:08:49.238090+00:00",
+        "sha256": "c14f4e162e6c1de0e68d812e23eca3d6a7491caf4b380e36f2961c78c77c0e85",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/589/",
+        "fetched_at": "2026-12-01T02:08:49.255885+00:00",
+        "sha256": "cbbb5e9b22b9989f96d96e017a86d289f6ab4d9d2b5724989b22134730511717",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/632/",
+        "fetched_at": "2026-12-01T02:08:49.365771+00:00",
+        "sha256": "d294dacbd4e0f6855e7f6f4c40b0bb1ad43c241231d43b1e399fbb16c66f611e",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/637/",
+        "fetched_at": "2026-12-01T02:08:49.437204+00:00",
+        "sha256": "d55bb5c087114f7f4dfae8d57fc595e6df9668d2eff9010362cd8f64b86ac3e0",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/642/",
+        "fetched_at": "2026-12-01T02:08:49.450254+00:00",
+        "sha256": "254a00d04ea4f1255b376deee63414ff161f7b9a613541819746baa46ec426e5",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/638/",
+        "fetched_at": "2026-12-01T02:08:49.510337+00:00",
+        "sha256": "82382ae11bf458c37bec7357c25421ce716f82a4d3f5b6a76b118aad80578771",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/645/",
+        "fetched_at": "2026-12-01T02:08:49.594256+00:00",
+        "sha256": "9c0b0c2774d7e7c5c0a4508b6f2e6bad11d44a096350c4f0c768bba7a709487e",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/259/",
+        "fetched_at": "2026-12-01T02:08:49.651438+00:00",
+        "sha256": "b31da5ac09aec42ce7340b39ffa577d3559730b766075716fdd37488cf6c657f",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/267/",
+        "fetched_at": "2026-12-01T02:08:49.676404+00:00",
+        "sha256": "44099012a931d62c2d4366b6de69e53c23ce6308c7c1497273fa1c5c6d89d029",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/300/",
+        "fetched_at": "2026-12-01T02:08:49.702819+00:00",
+        "sha256": "d90e7583e075f02ccbf7e6029a425dc82157b7c32eff793469e18647e936b831",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/304/",
+        "fetched_at": "2026-12-01T02:08:49.791658+00:00",
+        "sha256": "5aeb9a245d6f1d4933e36c2af06261ac8943531abd7174243c2e46e421d9de06",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/301/",
+        "fetched_at": "2026-12-01T02:08:49.795895+00:00",
+        "sha256": "4b19ffc2b3aa816d1a1be3a1f3568ee827a1a59b5da321bf3100f7d740eff1de",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/302/",
+        "fetched_at": "2026-12-01T02:08:49.849547+00:00",
+        "sha256": "1430e8826ab9c0f88009a65c0bac46d6ceb344d8db301e3efb9f704eb0f3a612",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/305/",
+        "fetched_at": "2026-12-01T02:08:49.878261+00:00",
+        "sha256": "f44e2d486227ee0e9515f3b3c2237331ce515052e48029fec44e645a0820ea6f",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/303/",
+        "fetched_at": "2026-12-01T02:08:49.892921+00:00",
+        "sha256": "2eda0f67ae602742eb4f6bd4e5c6375b167db2116dff6b576289e95995389595",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/307/",
+        "fetched_at": "2026-12-01T02:08:49.935211+00:00",
+        "sha256": "9c0bb184efc26b507ae8e45c0b0a6b9252c5baf8894f6260df732da68feccf5c",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/308/",
+        "fetched_at": "2026-12-01T02:08:49.966755+00:00",
+        "sha256": "9bee19923e44b72fa8790307d1bb3424d8c9a115dad5b28a6393d64f13f3e036",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/306/",
+        "fetched_at": "2026-12-01T02:08:50.012385+00:00",
+        "sha256": "c8f21bf09622966488327aa4d63d7f8527f68eb039370788a2a03282629cbfa2",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/310/",
+        "fetched_at": "2026-12-01T02:08:50.032547+00:00",
+        "sha256": "ac25a1c06b68313f246aa1c9f4c45550c4ab735d6580807f003ba34b25895205",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/311/",
+        "fetched_at": "2026-12-01T02:08:50.056852+00:00",
+        "sha256": "b34432bd80d76d3b478f239b478ad8346589e7b510fa40de9b5108b271d97b93",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/313/",
+        "fetched_at": "2026-12-01T02:08:50.128846+00:00",
+        "sha256": "094ddecb13fd909ec348087e3e3f34c48c082cc9d088adec398a884bcfb568f5",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/309/",
+        "fetched_at": "2026-12-01T02:08:50.113218+00:00",
+        "sha256": "b856a87bae573bbde20a3fcc2dc156680143f2e14d8a9794329a1ec2e45b3817",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/312/",
+        "fetched_at": "2026-12-01T02:08:50.219779+00:00",
+        "sha256": "ba65a5eda8ead6edf9ab69221a2f997d4747b381b68ce521c8b870d59a17703d",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/315/",
+        "fetched_at": "2026-12-01T02:08:50.218718+00:00",
+        "sha256": "c3dd1b5ebae68665f69e35747b383536aee547f12cc4efeee55718e46b6480ff",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/314/",
+        "fetched_at": "2026-12-01T02:08:50.257616+00:00",
+        "sha256": "7c51a4315f90d1dc1f9be79b768d8dea3465ec6810fdf3d2c65ca608daafe94d",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/316/",
+        "fetched_at": "2026-12-01T02:08:50.336506+00:00",
+        "sha256": "6f7227d0fc78633da01ca1e94cf8591692cead06ea0ea4ac367aa6eca3b9cc2a",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/319/",
+        "fetched_at": "2026-12-01T02:08:50.347296+00:00",
+        "sha256": "293f1dc72629627dfb8451567656a8f04089a4c464bccc755305949ca94b5f75",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/317/",
+        "fetched_at": "2026-12-01T02:08:50.429669+00:00",
+        "sha256": "4e4689ba4849c42cec87ece2aa8b92d89eddcbb2bb5ee0109e43611a099911d8",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/322/",
+        "fetched_at": "2026-12-01T02:08:50.523607+00:00",
+        "sha256": "5b9b98576aebee091d5f44f7161012bfaac83437fbb728112c8161355ac1370c",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/320/",
+        "fetched_at": "2026-12-01T02:08:50.578335+00:00",
+        "sha256": "796b7f1bfc2b3c439b168810073fe0daed3511116cc97b7773c00bd28234070a",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/321/",
+        "fetched_at": "2026-12-01T02:08:50.556917+00:00",
+        "sha256": "925d7b2aa4739ebb10a62ec46ef5ebc57f7375028bb1e82235ae94d8f3aad7c4",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/318/",
+        "fetched_at": "2026-12-01T02:08:50.670196+00:00",
+        "sha256": "6dcf47f339667f4df0979beb57ded8b7cbaa10e96905334bbb08d0e41cbd54c2",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/554/",
+        "fetched_at": "2026-12-01T02:08:50.685009+00:00",
+        "sha256": "c7a3c0f01ffa8a57f3d42abde5bc033c1c5ecfecbdda61c3884040f41d8d8efa",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/323/",
+        "fetched_at": "2026-12-01T02:08:50.687733+00:00",
+        "sha256": "00fc2ba3b4eb854a684f75daa4aca31877f672cc15c8b1e64687f127d6520faf",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/324/",
+        "fetched_at": "2026-12-01T02:08:50.689567+00:00",
+        "sha256": "4c75f2a17d66018aa637f3a454a4069f32abda2c2c63465431f201dc1456f113",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/571/",
+        "fetched_at": "2026-12-01T02:08:50.773533+00:00",
+        "sha256": "24fe1744beda26a1fd8135562ea6ff010990793fe60d050c260129558b144e13",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/562/",
+        "fetched_at": "2026-12-01T02:08:50.871645+00:00",
+        "sha256": "46ffb14dd52624d9b4c25062b366bb8520e190372182e501eea9ea53bd932b6a",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/564/",
+        "fetched_at": "2026-12-01T02:08:50.884716+00:00",
+        "sha256": "938f90dc6393ed617d8563b524a5f196cebb43f739b50a4d9a923f5e8a030cef",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/592/",
+        "fetched_at": "2026-12-01T02:08:50.973651+00:00",
+        "sha256": "30acd353bc8f93335c03457d1bebca0c5d6911b9cab6dbf2404b137a3a91d4c2",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/619/",
+        "fetched_at": "2026-12-01T02:08:51.038207+00:00",
+        "sha256": "9a0c618ce4ca83a0d85ad6301842280718921e6abb9f33bbdd258e094dcf04d6",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/640/",
+        "fetched_at": "2026-12-01T02:08:51.057735+00:00",
+        "sha256": "b35638dde1cca285ff643d8c976f125d761a8ed9545a70988687fc51f9b0bbde",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/602/",
+        "fetched_at": "2026-12-01T02:08:51.091241+00:00",
+        "sha256": "40529401e55fd52383d0cab65324093733b919ff1984efcce0f05a540877e85a",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/260/",
+        "fetched_at": "2026-12-01T02:08:51.135211+00:00",
+        "sha256": "4dfaaa527de8767763a4c82fd18d99d1aaeb21f6960dfd67d61abbbe26a4c9e8",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/326/",
+        "fetched_at": "2026-12-01T02:08:51.291685+00:00",
+        "sha256": "415c6c921821217ba9171468fcd001addfc7b2b6a97d578d6ef96e40755a507a",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/329/",
+        "fetched_at": "2026-12-01T02:08:51.334234+00:00",
+        "sha256": "f00384dfda1717d4975bd011a5fe2e72369f4994e1f3497e8d30fb86cf9b1759",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/330/",
+        "fetched_at": "2026-12-01T02:08:51.415535+00:00",
+        "sha256": "7ba666c07304e07c88e5ddec87600118c1b7c721df5d56e76bc6259412754caf",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/327/",
+        "fetched_at": "2026-12-01T02:08:51.439676+00:00",
+        "sha256": "5a992dc426bd359d47ff8feebbad229cf9c1a4477d75c4b8d2a7749f7641ca64",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/332/",
+        "fetched_at": "2026-12-01T02:08:51.502224+00:00",
+        "sha256": "814d807ac2d3daf1b5bacef238db6ea180a5c1bcf6fa0af3866677a39a5f039e",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/331/",
+        "fetched_at": "2026-12-01T02:08:51.530445+00:00",
+        "sha256": "bbfd481a54def7b04d37b9cc7df885ec70154f43b14c6bd3055149aee7c4768b",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/334/",
+        "fetched_at": "2026-12-01T02:08:51.644395+00:00",
+        "sha256": "2ae93296e8adc5fb90dd97b7eb46fd9bd4355329aea4d3eacdb83ec670746f47",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/333/",
+        "fetched_at": "2026-12-01T02:08:51.663625+00:00",
+        "sha256": "cf4261a63279dc4b6c54e7ab25dec32b174be24e2d67660c4e5c2086256f271d",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/335/",
+        "fetched_at": "2026-12-01T02:08:51.761996+00:00",
+        "sha256": "13e39b59383c63d4400e35c9f799eff42359309cc16c844d04e0f21bb0a24565",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/336/",
+        "fetched_at": "2026-12-01T02:08:51.822112+00:00",
+        "sha256": "a4293b664f89d6b50e96994ddb73293ba1772c9ba877470eb6dd848338e019a9",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/338/",
+        "fetched_at": "2026-12-01T02:08:51.955828+00:00",
+        "sha256": "541ab9b6272191116c648fec5313319896f5219c488c324057cc16c8cf15431d",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/591/",
+        "fetched_at": "2026-12-01T02:08:51.967854+00:00",
+        "sha256": "8c5a18da60d2696656d14c36ce63186f87007af7846f83eb48ebd6c71a8d5708",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/337/",
+        "fetched_at": "2026-12-01T02:08:51.983298+00:00",
+        "sha256": "9c297b2171b1f8ae3e23cfd8eb670cba6ee034928d3edc4c3b00917dd3af21c7",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/339/",
+        "fetched_at": "2026-12-01T02:08:52.038346+00:00",
+        "sha256": "9a3c7e72ba9d2e280e6edcb494b8d1e2f01b3ee753be68c9cc2adaaafc8b4582",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/342/",
+        "fetched_at": "2026-12-01T02:08:52.164239+00:00",
+        "sha256": "85cdcc9a0451a9f83dbd211ff035c2798d8ac4dd9f710f0fdcad93e40fe7eb9b",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/341/",
+        "fetched_at": "2026-12-01T02:08:52.166662+00:00",
+        "sha256": "12469edda44e0b1f3f6484d4700ab91746b1198c6b79a0ea670cce36db2def8f",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/343/",
+        "fetched_at": "2026-12-01T02:08:52.189694+00:00",
+        "sha256": "1d5de96568f8b4ff2d9f2f68dbcdaff982a18041c798289c09e872b148870510",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/346/",
+        "fetched_at": "2026-12-01T02:08:52.257612+00:00",
+        "sha256": "d4cb36ce7b198597c93586f8c07df7529820fb8b52a37a479aa493727318ad63",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/344/",
+        "fetched_at": "2026-12-01T02:08:52.290691+00:00",
+        "sha256": "9174c109936d24cfa87cfcc834e5bd0f220196eb07bc55da38de6e1b20b763ef",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/345/",
+        "fetched_at": "2026-12-01T02:08:52.368162+00:00",
+        "sha256": "3870c6f33a5ac89a959d3ad82531fc3185b32de6accb11bff1ed0ca1123941fb",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/347/",
+        "fetched_at": "2026-12-01T02:08:52.412823+00:00",
+        "sha256": "ba922b3fd0d104815f93db0b285f104c15bca993c87884ae1588d4bbddaff3a7",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/348/",
+        "fetched_at": "2026-12-01T02:08:52.454247+00:00",
+        "sha256": "73af600629f99a0f031375c0ca74ec00db385e977dc4f5676a96e9d8a2afcb2d",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/385/",
+        "fetched_at": "2026-12-01T02:08:52.469728+00:00",
+        "sha256": "cc22982b38a7b783c3f88319aeb5a0e30c349b99c9fbb075e557ae4eb45d4ec2",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/598/",
+        "fetched_at": "2026-12-01T02:08:52.613629+00:00",
+        "sha256": "15f6bfe715a52622af7f8d33f6ebc907bedc4d15f62b7de014a86219d70e6f55",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/603/",
+        "fetched_at": "2026-12-01T02:08:52.673180+00:00",
+        "sha256": "f4c982e58ab2ee04494b2ff710c17517dacaf7b2bcd0af9efd9e9496100c968b",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/604/",
+        "fetched_at": "2026-12-01T02:08:52.677540+00:00",
+        "sha256": "700009673b9c657bb64b487e7d4e14987ffe761b28c182e23420b8f831597776",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/349/",
+        "fetched_at": "2026-12-01T02:08:52.685324+00:00",
+        "sha256": "667f5fd72ebd6ab203342cde84facc260f8381c4e556466ed902e09a4e9bcce3",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/648/",
+        "fetched_at": "2026-12-01T02:08:52.885785+00:00",
+        "sha256": "0bbe072a22238b506f1c39e1ac7aa9741b7980c87dff0979ef0b9ac4865b523b",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/641/",
+        "fetched_at": "2026-12-01T02:08:52.887813+00:00",
+        "sha256": "bac24f24895361582680a813b14c6a97f0f5e0cfa0c391c2da85a96dca2d85d3",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/629/",
+        "fetched_at": "2026-12-01T02:08:52.928244+00:00",
+        "sha256": "62efc3c1d04528a4dc37218110dafc83250e7e60d101ee7ca5f48b0d5801dc4c",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/625/",
+        "fetched_at": "2026-12-01T02:08:52.945762+00:00",
+        "sha256": "60c5eaddac9e905857231c497aea820c92d4d7f9be93c12a4564e732c86d5504",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/353/",
+        "fetched_at": "2026-12-01T02:08:53.164365+00:00",
+        "sha256": "c41d4570d34ee2ecff6f5bc190afd42956a0b79ebbf673f0bdbd94a4de3d9f3f",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/351/",
+        "fetched_at": "2026-12-01T02:08:53.172378+00:00",
+        "sha256": "f07726c18117efabad741ba7c2a30ee8612484a7a6fd674c1871639d5511d825",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/352/",
+        "fetched_at": "2026-12-01T02:08:53.209787+00:00",
+        "sha256": "8f2859674f49aa6d3e268ff85825c41faa903984c78ddf22852bb14947f35411",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/356/",
+        "fetched_at": "2026-12-01T02:08:53.295188+00:00",
+        "sha256": "f48cd44d338fa435f7db61df3e8a985df5d8bc9a7c0b3b7b8839ec06fbd6838a",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/354/",
+        "fetched_at": "2026-12-01T02:08:53.373636+00:00",
+        "sha256": "b6724c253b9a70d09c1e94a5cc998fb96a8bcd6e41cdffb6fa608f2dfd809268",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/355/",
+        "fetched_at": "2026-12-01T02:08:53.378279+00:00",
+        "sha256": "cd6b344c4a35e42024adfccc02fe23c8a4aa3991c734c004ab30d97245e7eb36",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/350/",
+        "fetched_at": "2026-12-01T02:08:53.435488+00:00",
+        "sha256": "bfb6f6a9b39ee52997843381e1897e6bf0a537e3ea5a1196fccbc0d190e7b6c9",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/358/",
+        "fetched_at": "2026-12-01T02:08:53.483438+00:00",
+        "sha256": "af8bf8050838f74b735cec06dcfa98b5a33fdfd2eae686d963db718415d5c553",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/357/",
+        "fetched_at": "2026-12-01T02:08:53.509416+00:00",
+        "sha256": "9a47e54ae25fb12cfc7cc9dde5b87aa3e47f1282980d5ca83456db94733f9daa",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/359/",
+        "fetched_at": "2026-12-01T02:08:53.676482+00:00",
+        "sha256": "5866145024153300666756ad8f09ba218f59980cdb1963add1de0d3ad1fb573e",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/361/",
+        "fetched_at": "2026-12-01T02:08:53.692230+00:00",
+        "sha256": "1b41ae2c6fccc5d330a7127adee2b8d37a6ff3de6dc7b180137b31993ce32e8c",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/360/",
+        "fetched_at": "2026-12-01T02:08:53.702555+00:00",
+        "sha256": "4713a14cffa87d926dc12d503190e194010feac7f785aa1b46344711d2978f66",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/362/",
+        "fetched_at": "2026-12-01T02:08:53.736478+00:00",
+        "sha256": "1fd26986270f1ca76361300f277e256a3f3b803b810db94c3667918565593f9d",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/366/",
+        "fetched_at": "2026-12-01T02:08:53.903065+00:00",
+        "sha256": "381a9d65d37e22ed101ededb126096ad1b849d09d1633d9e7f429894f22f27d4",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/363/",
+        "fetched_at": "2026-12-01T02:08:53.917419+00:00",
+        "sha256": "2675e189a9653eb87dae7e993a7fa13d01219f80e8d009a52a6276a5c9f4e6fc",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/364/",
+        "fetched_at": "2026-12-01T02:08:53.937164+00:00",
+        "sha256": "ddfdd5374192f0775da022b0ab06e0e4fe786327e4858cceaee9f297ce6058f9",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/365/",
+        "fetched_at": "2026-12-01T02:08:53.973465+00:00",
+        "sha256": "c5da22316f183ca3c904147bb17dfed582d2a1c0259765e4b3e4b2294bfdb85d",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/367/",
+        "fetched_at": "2026-12-01T02:08:54.119406+00:00",
+        "sha256": "8680e382f1a8ad9b0518b637dd39b0506d7f46d0312faa81336bf428884e1f6c",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/368/",
+        "fetched_at": "2026-12-01T02:08:54.138866+00:00",
+        "sha256": "990a8672146cd5746211623a49cae863d599c610c419d6ef38e236e86aae0c68",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/369/",
+        "fetched_at": "2026-12-01T02:08:54.148512+00:00",
+        "sha256": "24543ef1a49ba37c470e4cdc7a3e17d0987a7b429f96627867f6f30d8032471b",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/373/",
+        "fetched_at": "2026-12-01T02:08:54.254382+00:00",
+        "sha256": "69fca6e57cc7232689d49ab679376879e877d3f4d8a44a6d5172aace1f9d83db",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/372/",
+        "fetched_at": "2026-12-01T02:08:54.344920+00:00",
+        "sha256": "98008a4629973c1631ad0fe32781af00d710249ba4f20a5f3d5ce886cce59610",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/371/",
+        "fetched_at": "2026-12-01T02:08:54.357760+00:00",
+        "sha256": "fb7b417689e5326b7debbd26eaa96fc2197eeeaad7079e7dca9bd8b8a025737b",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/370/",
+        "fetched_at": "2026-12-01T02:08:54.365546+00:00",
+        "sha256": "8e9c40b1b9a87e3385c27e9f0c9683790f91a32e02b6875d2b67d7bb8e79183c",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/374/",
+        "fetched_at": "2026-12-01T02:08:54.481627+00:00",
+        "sha256": "162d41fb80becb24d3c3c01635ea11f6ba1127482f441e05297e5fb81ae56fba",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/376/",
+        "fetched_at": "2026-12-01T02:08:54.559059+00:00",
+        "sha256": "b6c87b887f4ed0c9a28e0a90c6959c32349f1cd0be741a4db2ac2f58d5aa7e9f",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/375/",
+        "fetched_at": "2026-12-01T02:08:54.560291+00:00",
+        "sha256": "80bbf382d241756160ec3e4c75d38ecd842a71dfb56ce7b0e299033bcfd29a7e",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/377/",
+        "fetched_at": "2026-12-01T02:08:54.574961+00:00",
+        "sha256": "f667bc4706bda40cbe19c3ec7469f8a5731e46073485bca1ab5a11fd32df2d34",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/379/",
+        "fetched_at": "2026-12-01T02:08:54.652617+00:00",
+        "sha256": "e5cac5f75c3e503fac6594aafdb4c049b5b226e9b4754454aa792451d3343fca",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/378/",
+        "fetched_at": "2026-12-01T02:08:54.682494+00:00",
+        "sha256": "e2ccc7f107798d0c2a983103d087ccd272c1ce43d9ae8a5ef0127b1930fee8d2",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/380/",
+        "fetched_at": "2026-12-01T02:08:54.764468+00:00",
+        "sha256": "f54b9c7fdb6ba6bc2f07d5b2ae488ca4a4fc493e73c07d045a99dec794b65775",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/381/",
+        "fetched_at": "2026-12-01T02:08:54.768244+00:00",
+        "sha256": "084427f77058e305278209e323cf8b38a129abc0caa5051ca71da42b2a802e95",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/382/",
+        "fetched_at": "2026-12-01T02:08:54.846168+00:00",
+        "sha256": "b90afe09fc0d401c05f3e402780eb8585ebe050cfaf2aea93940ac844877689e",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/383/",
+        "fetched_at": "2026-12-01T02:08:54.888040+00:00",
+        "sha256": "f2f012a1c0820fd505fbbb77a49da4e282087d2de7f3ac0b4ce71e7bd00a4ef2",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/579/",
+        "fetched_at": "2026-12-01T02:08:54.961469+00:00",
+        "sha256": "1bd0145a5207a1a2da997da1a6ac701b90d123bb429077b7595e8a3551291d77",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/627/",
+        "fetched_at": "2026-12-01T02:08:55.000010+00:00",
+        "sha256": "4c93fa5abfc6f0f4b19e43f88c82323e3a5a42ab3af51a19c6527d7bd6c0b5d9",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/155/",
+        "fetched_at": "2026-12-01T02:08:55.049027+00:00",
+        "sha256": "f03a5f5b374cd96763d63771d029a6e6a99e3093aec63f218150b2f7a415c487",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/237/",
+        "fetched_at": "2026-12-01T02:08:55.080067+00:00",
+        "sha256": "9eb0a05e6db91180646949d008c3ee51102e05a32e9cd74b1ee54be08300a933",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/384/",
+        "fetched_at": "2026-12-01T02:08:55.157961+00:00",
+        "sha256": "e93bb2518366a14d12b260f12b63349803ade1593e2f8574fa95d4c51c0428c2",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/386/",
+        "fetched_at": "2026-12-01T02:08:55.193556+00:00",
+        "sha256": "f5c9062f1c71a4efd0253caa098b4fe90c5cc1a1f9c906fbf8321d36181b52f5",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/387/",
+        "fetched_at": "2026-12-01T02:08:55.291356+00:00",
+        "sha256": "b7137c370f961425c87a7b1fe2a0d62b10cae88d928dd9809de259889eecb8e5",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/388/",
+        "fetched_at": "2026-12-01T02:08:55.306436+00:00",
+        "sha256": "065c3480e236533100488d238bc206347b95df5558f23037c28f8c1a9d392058",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/389/",
+        "fetched_at": "2026-12-01T02:08:55.362377+00:00",
+        "sha256": "3ad883846cf1524a44401426625ed17548c6f1a93afa890b8c2bbf82b4875790",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/391/",
+        "fetched_at": "2026-12-01T02:08:55.485554+00:00",
+        "sha256": "bd2a5cb81bb6a22afb84468af1a0a5461f2690d5410201f03d647440c3c56b25",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/392/",
+        "fetched_at": "2026-12-01T02:08:55.512423+00:00",
+        "sha256": "3c3d046372e0b56cbb79a7899a8f132b46a5597854d1474f8a4361e02a8231c1",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/393/",
+        "fetched_at": "2026-12-01T02:08:55.582865+00:00",
+        "sha256": "ad7c2dde5ae1ca78f47b5403347c7031cf9a168fcf993aaf5a3e760bb2b61dac",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/390/",
+        "fetched_at": "2026-12-01T02:08:55.587322+00:00",
+        "sha256": "30d2620a74b268abeab3af684881268d661776e81fc3a15c0eef804efe56bef4",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/397/",
+        "fetched_at": "2026-12-01T02:08:55.670838+00:00",
+        "sha256": "400594ca41b8ff6b5584956bc96df3945e11b53331d2f647a508e32f7eaa04b8",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/394/",
+        "fetched_at": "2026-12-01T02:08:55.721187+00:00",
+        "sha256": "25c0c0c4b73a9c80f56eb2a55a8721addefcbe3cf1f71298f2678fa32d48e687",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/395/",
+        "fetched_at": "2026-12-01T02:08:55.722292+00:00",
+        "sha256": "2efb7fb126f5dc8c6a1ff61f8cae1bd1818f4f20022ae42852c1ac1fe689feae",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/398/",
+        "fetched_at": "2026-12-01T02:08:55.757979+00:00",
+        "sha256": "ae90b8237f8e7cb4bdd9ab9dad56db28a80569ce0667719610166c80704e7137",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/396/",
+        "fetched_at": "2026-12-01T02:08:55.779263+00:00",
+        "sha256": "661000a12aa203908d90f29a9f310fdca9beb4c95cd2205def0120f140428ad7",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/400/",
+        "fetched_at": "2026-12-01T02:08:55.820487+00:00",
+        "sha256": "308356ad648b1fffae0dcd5ef2231c37f5848740b79ae8c0a7b83ef46bd91126",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/402/",
+        "fetched_at": "2026-12-01T02:08:55.844413+00:00",
+        "sha256": "ce6ae06a31a72824b4c01b8161524ed3352ab84809032a0ff8c5a712f3cadb1a",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/404/",
+        "fetched_at": "2026-12-01T02:08:55.891899+00:00",
+        "sha256": "c0cd12fac69bc6680c453ef346fa4b6b7cb5a61257ae061e92d95cf3d5c1935d",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/399/",
+        "fetched_at": "2026-12-01T02:08:55.918022+00:00",
+        "sha256": "8d00682ddccd2fb3654642e7db848675b15c96f01b661be9b2aa48e4c5488355",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/406/",
+        "fetched_at": "2026-12-01T02:08:56.067276+00:00",
+        "sha256": "3dc2388365ee9ace7715891cdcec542fe308d70129a2a71071ee51684a5a2df0",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/407/",
+        "fetched_at": "2026-12-01T02:08:56.066074+00:00",
+        "sha256": "f8d2a83c4d86f24660ef4237091403d08bb592bdc5efc77ee7cf9ff786e6f36f",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/408/",
+        "fetched_at": "2026-12-01T02:08:56.095325+00:00",
+        "sha256": "76c50b46f9c554a367fa77d5f61dea5feb9c49d2fe28ed7a9bd415b64b34c9ae",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/409/",
+        "fetched_at": "2026-12-01T02:08:56.115966+00:00",
+        "sha256": "a9cbdefcb1326d9606c34a9a05a99447c275fc150af18b32de9f022c67ab5d16",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/411/",
+        "fetched_at": "2026-12-01T02:08:56.161836+00:00",
+        "sha256": "62a4160f218ec55b58b025d1183aaad19d0d5b20b22c2a32e41002d135e35df0",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/410/",
+        "fetched_at": "2026-12-01T02:08:56.273721+00:00",
+        "sha256": "8b46e6933805f62d21f1598c12fb2618aea83caec1a348df6a6775d85c1f86db",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/587/",
+        "fetched_at": "2026-12-01T02:08:56.307307+00:00",
+        "sha256": "deeccd86957b2c8fb7652298270d842c4613cb1b4db8a447e58636922bcad5f0",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/481/",
+        "fetched_at": "2026-12-01T02:08:56.329754+00:00",
+        "sha256": "747e10c9203e8f4f03f349ed697a74b268a92d3040dacceeac2c1587cd64015d",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/616/",
+        "fetched_at": "2026-12-01T02:08:56.374377+00:00",
+        "sha256": "4e25150df160377437100104a436d8bcab22359f0325b086741a3ad0f8a5a976",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/628/",
+        "fetched_at": "2026-12-01T02:08:56.442335+00:00",
+        "sha256": "9c14796dd1b8881d118ed767aa62b0d4004fd21f4d6062a54960bfb1cb3409db",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/621/",
+        "fetched_at": "2026-12-01T02:08:56.469646+00:00",
+        "sha256": "fa11f12bc432a3f99cc74d605606ad1f34fad649d18a2619781d750fc823bcb1",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/622/",
+        "fetched_at": "2026-12-01T02:08:56.526351+00:00",
+        "sha256": "bcbde16633f3aff5568175a3b0c0d31be333f87c3db77a6e341dd98e75022ad0",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/653/",
+        "fetched_at": "2026-12-01T02:08:56.568113+00:00",
+        "sha256": "23a3bf8f0b41b032f0c761a8f30ad0da9e86ff8ee84d747e2048a115a1d37d0e",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/131/",
+        "fetched_at": "2026-12-01T02:08:56.659251+00:00",
+        "sha256": "03880afef3970d6ace516b7c665fca9e798dd2dbcca36c50d8e26be3eadf5418",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/43/",
+        "fetched_at": "2026-12-01T02:08:56.665195+00:00",
+        "sha256": "13a57aa679e00485d86c7685f7ebbf52ce42bbe9c09ce244f4646b57c359bd16",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/162/",
+        "fetched_at": "2026-12-01T02:08:56.751015+00:00",
+        "sha256": "1e857f26a2090f42c1d2a273b1af0905ac7eaca76e3c1b360bba946f9076093b",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/325/",
+        "fetched_at": "2026-12-01T02:08:56.764368+00:00",
+        "sha256": "a22dbcb00d9e426ca9e530b5c1c276ac8a172e4db0630e402aca362c147e7182",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/412/",
+        "fetched_at": "2026-12-01T02:08:56.873236+00:00",
+        "sha256": "d6d1fa29569bbd5a213e824d252799d6087ea711779a2db528fb405783f9ccc0",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/413/",
+        "fetched_at": "2026-12-01T02:08:56.884576+00:00",
+        "sha256": "0a104b62b59ecc519974fa5685f1afb974f7c451d1b56280e9d4c585e2ad406f",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/414/",
+        "fetched_at": "2026-12-01T02:08:56.948372+00:00",
+        "sha256": "907580128d3f5346a3f414f821d6aa381d53323e951bfb9a538953a156d3bc7b",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/415/",
+        "fetched_at": "2026-12-01T02:08:56.964669+00:00",
+        "sha256": "7560ad76788ceff29d43195f1f57750cd940802029ec737e7c0bfe433176bfde",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/417/",
+        "fetched_at": "2026-12-01T02:08:56.975570+00:00",
+        "sha256": "e115fcbfab253c5cc8679654241c82df988efc38a01196bd5cfaeff14377cd39",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/416/",
+        "fetched_at": "2026-12-01T02:08:57.068850+00:00",
+        "sha256": "099a47366220d4f69814777209f087b3d919cf5a5391cca65aee7d015b42e039",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/418/",
+        "fetched_at": "2026-12-01T02:08:57.144564+00:00",
+        "sha256": "1e47a5072bf750f3e0910583c14d80f24746dcf3352d2a8ce54a34e650895268",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/420/",
+        "fetched_at": "2026-12-01T02:08:57.186509+00:00",
+        "sha256": "217cedbc90aa404363619b0a35d64fb4c528a4654203df3936e83d5ecc138591",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/419/",
+        "fetched_at": "2026-12-01T02:08:57.185399+00:00",
+        "sha256": "8606e59a26331a0b89f6fd0290708a97a381e24c65c07b42ca99674d4b4c43d6",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/421/",
+        "fetched_at": "2026-12-01T02:08:57.291388+00:00",
+        "sha256": "04f7968bfbedf2fef5887e02fe7b52cbbef607a9ba2eade648fe9d83c806b352",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/422/",
+        "fetched_at": "2026-12-01T02:08:57.340608+00:00",
+        "sha256": "3e4a39abc37975af144db9c68f96eb09fa7752f59768e02af60d0a0e25bc1950",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/423/",
+        "fetched_at": "2026-12-01T02:08:57.381270+00:00",
+        "sha256": "d4cd76bd37a6d64a2f7dba4835667efc01c75c34e9641c76692b502ea041a4d5",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/426/",
+        "fetched_at": "2026-12-01T02:08:57.455968+00:00",
+        "sha256": "0f477915d39bcb7fa34f82d6e7f72362369eef1ecf689f30837fbf648f857f18",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/427/",
+        "fetched_at": "2026-12-01T02:08:57.470754+00:00",
+        "sha256": "93f6049e40bb42503e6434061f42383fe19ebeb64aa3bde75eff936471d51202",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/425/",
+        "fetched_at": "2026-12-01T02:08:57.489511+00:00",
+        "sha256": "b848d49e12782877a2107eff3d51e65b3b5e7c5baa58f81d6318ec4a0af48932",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/424/",
+        "fetched_at": "2026-12-01T02:08:57.491130+00:00",
+        "sha256": "9a36d7f5cb7fb46cde3e1e30141d38b778d1e34a6ec53f4c4318001959d6bb6a",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/428/",
+        "fetched_at": "2026-12-01T02:08:57.654186+00:00",
+        "sha256": "fb99c514111825b4b234c9d69e057af3f40646d1e2ddcf3124c4f643234264f6",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/429/",
+        "fetched_at": "2026-12-01T02:08:57.694922+00:00",
+        "sha256": "a0c8f7a1af8337bbe1ad2b71438303feadd01acb69b27785bfb01fd727d35c19",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/431/",
+        "fetched_at": "2026-12-01T02:08:57.696322+00:00",
+        "sha256": "05ff26881c95778f325e1d87b3e0996ee7b98c29d264a317e55d0ca8987f1097",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/430/",
+        "fetched_at": "2026-12-01T02:08:57.698378+00:00",
+        "sha256": "03f2c9617875ed57bdb9c956a174bc2f6bbaea8420b68ee9efb148d85ae1a25f",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/435/",
+        "fetched_at": "2026-12-01T02:08:57.905157+00:00",
+        "sha256": "e20bea35c5d2ccc581d562b12cd1189729dd9cd36c44b3c1e66b498011e12803",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/434/",
+        "fetched_at": "2026-12-01T02:08:57.929497+00:00",
+        "sha256": "99859366c379a5b7d4e5193c8c667a3a407c51c4f209f703c8db6fd838666e51",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/433/",
+        "fetched_at": "2026-12-01T02:08:57.951283+00:00",
+        "sha256": "a2f531fb7954560a9eb5ef4c7f29b61510574f1120ce11d234de3a729efef963",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/432/",
+        "fetched_at": "2026-12-01T02:08:58.035836+00:00",
+        "sha256": "c6c209cc4cd227390644147f02c0bef0b238328906c987d5c7c3268c698a5744",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/437/",
+        "fetched_at": "2026-12-01T02:08:58.134610+00:00",
+        "sha256": "b49fef1a89307d2345e883ecdd8ef88671458b5d1a7e4d049fe8d3758e19cc39",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/436/",
+        "fetched_at": "2026-12-01T02:08:58.135754+00:00",
+        "sha256": "5e0a3c5d98d54e154e818400b7269a163a44987cdd896b378ea14d78892981d2",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/438/",
+        "fetched_at": "2026-12-01T02:08:58.145240+00:00",
+        "sha256": "5955231a06f23b8ba8605443354e9be25ea951c4df5a81aadd4d7003501fbfd3",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/439/",
+        "fetched_at": "2026-12-01T02:08:58.150947+00:00",
+        "sha256": "d72aa84ade2b3cc77df805a9754011ee89aa983206378e00d5859b73afcbccd2",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/405/",
+        "fetched_at": "2026-12-01T02:08:58.352162+00:00",
+        "sha256": "7c716bee0f478fd35a92617be2f6761f6abc6d941b920637064060f4e6e91349",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/442/",
+        "fetched_at": "2026-12-01T02:08:58.385339+00:00",
+        "sha256": "fcac7aae08d4e5b07f8483653fef8d98973546f407ef6a050fa652dc7c2771da",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/440/",
+        "fetched_at": "2026-12-01T02:08:58.396266+00:00",
+        "sha256": "44cc2fd5bf0c5527735fa467dd1ec93635c72359ccc2d0416d41131f87ad4e5f",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/441/",
+        "fetched_at": "2026-12-01T02:08:58.398195+00:00",
+        "sha256": "dcc0cb3ac954e9a519b49cd5e3bcf189c618bf7a64d7bf9cea43ecc71e3c8157",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/444/",
+        "fetched_at": "2026-12-01T02:08:58.480501+00:00",
+        "sha256": "026ba1ed93ccd51c353b1e942dd63ef7943b49518ac34e428342ddf532d15cca",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/446/",
+        "fetched_at": "2026-12-01T02:08:58.489585+00:00",
+        "sha256": "3b0d9829c9a9672c87b6ba0c1d463dc15bd3df038e7332ae6aa614938b183603",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/447/",
+        "fetched_at": "2026-12-01T02:08:58.574224+00:00",
+        "sha256": "75ae58fdab55518214708bee5861b7bd2992607858f604ecacd827fc75b511c8",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/443/",
+        "fetched_at": "2026-12-01T02:08:58.588625+00:00",
+        "sha256": "f889263f38fdf330b1ca97f80e31796a4a383c38b6a29e7efb17f4915f5d8be5",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/445/",
+        "fetched_at": "2026-12-01T02:08:58.628090+00:00",
+        "sha256": "f27a97468939fba163407881c1373a93ae2fe4d36685637eebdc93d1138f73f9",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/448/",
+        "fetched_at": "2026-12-01T02:08:58.718437+00:00",
+        "sha256": "6bbaa5833b36fec237bc6a8ed8541d448f834ccfa78fcfa4ca7d07aca5bf80a6",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/451/",
+        "fetched_at": "2026-12-01T02:08:58.741685+00:00",
+        "sha256": "0fd2fec280762832a9e7375affe542e9444dccaf5c134fd7616fcf526b60a6f9",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/450/",
+        "fetched_at": "2026-12-01T02:08:58.802123+00:00",
+        "sha256": "ccbd93083111d5274bd47134d60ed79d92ccaddd424e94da7efdce40bc345f7a",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/449/",
+        "fetched_at": "2026-12-01T02:08:58.814257+00:00",
+        "sha256": "ae04aae76392c5499603ce1c60c92ae11e0a30e4c1fdfda034e4bc11ba49a927",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/453/",
+        "fetched_at": "2026-12-01T02:08:58.818127+00:00",
+        "sha256": "087e76d6009930096c3a75c5472e6be66578db3b7c01d60a560c499317fbfb2d",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/454/",
+        "fetched_at": "2026-12-01T02:08:58.841266+00:00",
+        "sha256": "907754679106532bf748ff4f0fdc0975cd42fc2f2f1afbcfa789d15c8a20bf77",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/458/",
+        "fetched_at": "2026-12-01T02:08:58.912234+00:00",
+        "sha256": "6c064839ce8c57da3aa161abd7e14336680068894bff870d28370d93c9aaea6a",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/459/",
+        "fetched_at": "2026-12-01T02:08:58.934912+00:00",
+        "sha256": "fa1dddcfcffbb328bcb530df3ded72d03235517daf563a65e373a451386566ca",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/456/",
+        "fetched_at": "2026-12-01T02:08:59.046188+00:00",
+        "sha256": "ca91ae7fa4a2f64ba10b74ae9826cc94a3d29cb2096a28d2039f5961be5bb0fc",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/457/",
+        "fetched_at": "2026-12-01T02:08:59.113083+00:00",
+        "sha256": "9651e42b8c8605930060b917ced8ddc637d4e8c430d45b3d8ae6041fed168b90",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/462/",
+        "fetched_at": "2026-12-01T02:08:59.132459+00:00",
+        "sha256": "b2dfc92eb74ecb184fa2e1c045541951d54aec71fe3219b3d5368df1f0df4f62",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/461/",
+        "fetched_at": "2026-12-01T02:08:59.139840+00:00",
+        "sha256": "7063250bf2e3418d946b8ca703c087dab81b6969e905ff546728eedf9b464650",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/463/",
+        "fetched_at": "2026-12-01T02:08:59.206314+00:00",
+        "sha256": "26ea8a69d9c4a714583b40e0355025da83ce7becedcd026bbefc3ec19518a025",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/460/",
+        "fetched_at": "2026-12-01T02:08:59.207937+00:00",
+        "sha256": "78c183f05988eb91987a1573a6cf18c89102b33ddbf075fd343c14e2c56d95c1",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/465/",
+        "fetched_at": "2026-12-01T02:08:59.251893+00:00",
+        "sha256": "8a295cfecd9fd0096aebe2ac50dc44d3485788ecfc2d5c32bb10f11e48097006",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/567/",
+        "fetched_at": "2026-12-01T02:08:59.337589+00:00",
+        "sha256": "792fca04f4792943f4bc02df6c11f45d06d40d9433a7991b7b0c3d1ed35921a5",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/464/",
+        "fetched_at": "2026-12-01T02:08:59.362525+00:00",
+        "sha256": "47053ad57f8cf3968c3b36c69b0c071485c06469d9ff41ef7326ea0a9cbe14ac",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/559/",
+        "fetched_at": "2026-12-01T02:08:59.409787+00:00",
+        "sha256": "eda648b912490648dbbdf48751813c2397f222e7d87eaaa361fda6a1c5a8cdca",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/466/",
+        "fetched_at": "2026-12-01T02:08:59.436902+00:00",
+        "sha256": "71e4ffa14efb3aabc097e18240f2bf04e47b107c656cd1ae1d4e148dffbc04b7",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/609/",
+        "fetched_at": "2026-12-01T02:08:59.632167+00:00",
+        "sha256": "0e4a92617b879bee702d291b22ef624daa12b2304bde0f01bf848e4a8c0ff1a0",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/659/",
+        "fetched_at": "2026-12-01T02:08:59.647180+00:00",
+        "sha256": "48c7b39d4f7e7d78347e669ed719f7c28d500012a9bca3af97ca67e7458075df",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/634/",
+        "fetched_at": "2026-12-01T02:08:59.686890+00:00",
+        "sha256": "85b67349ec5846b27a1240e448fb7543908d89027e8e9db4a5989833cd074440",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/593/",
+        "fetched_at": "2026-12-01T02:08:59.693294+00:00",
+        "sha256": "9fb0a69bcea747ac86032dab3eb74510c3c903cff28dfece7af735156c4c81ca",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/663/",
+        "fetched_at": "2026-12-01T02:08:59.826003+00:00",
+        "sha256": "b1edbe46fa1aaccfcea52a1702c187d3557796f351e7f7c538713ba53165a4fa",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/665/",
+        "fetched_at": "2026-12-01T02:08:59.890124+00:00",
+        "sha256": "b9b2b7701ef8b855909b26b9d6d58f056734213fa92db24f952b92ac220e2841",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/666/",
+        "fetched_at": "2026-12-01T02:08:59.892220+00:00",
+        "sha256": "fbeaa6c14d168abf1fe4ab492665db37730c23ded4f94f0a7ded908ede1503e7",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/167/",
+        "fetched_at": "2026-12-01T02:08:59.918082+00:00",
+        "sha256": "2cb1b4ed91f93aaaa927524a3d18e9516e888f1aaf015c32544d8f7d6cf3fcca",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/664/",
+        "fetched_at": "2026-12-01T02:08:59.917095+00:00",
+        "sha256": "01a7889961a0862c8ac688c15e0a53b78f7d6b99db94c8a03143dc5bd123a9b9",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/201/",
+        "fetched_at": "2026-12-01T02:09:00.104980+00:00",
+        "sha256": "4be2518a47f9719deb2e4fabc49d6199330b6414b24d710c6684eda720af0dc2",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/467/",
+        "fetched_at": "2026-12-01T02:09:00.117761+00:00",
+        "sha256": "38c1dddf10619b366c3a8ce4a0000d09ac3e5770a29504c04de1ab445de4bff2",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/469/",
+        "fetched_at": "2026-12-01T02:09:00.116747+00:00",
+        "sha256": "27e4ee20f81ad94ae1c38de01b20d388c595bd6aac657a9393419ab65050ca98",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/468/",
+        "fetched_at": "2026-12-01T02:09:00.129746+00:00",
+        "sha256": "089db4525118dc8f6ede1d73d573b9f905656bb49929cc1a7b36dc1e4c1d72ee",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/470/",
+        "fetched_at": "2026-12-01T02:09:00.303673+00:00",
+        "sha256": "ec63c97d1fcd8cd88114e6606194b9492849b2f116bd4f3e6f800ca2e78da252",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/472/",
+        "fetched_at": "2026-12-01T02:09:00.327739+00:00",
+        "sha256": "294d5ff76f9307d14776a8893260e3831530d011c4ba3bc542480a64449008d9",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/471/",
+        "fetched_at": "2026-12-01T02:09:00.411522+00:00",
+        "sha256": "e0c3129606daa13de97be3fea9c316aa2d89c86a01407e33942da7a80aab6a69",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/474/",
+        "fetched_at": "2026-12-01T02:09:00.520351+00:00",
+        "sha256": "56c6e7cc80ea76ef7a6d66392688a47888d2c76c278fdd5413156419b803ca0f",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/475/",
+        "fetched_at": "2026-12-01T02:09:00.519097+00:00",
+        "sha256": "5b286f1ebd88147949d21e1e782a9f94b4afb7b921833d2b8efee4e7ce31f15b",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/473/",
+        "fetched_at": "2026-12-01T02:09:00.535111+00:00",
+        "sha256": "4ec2419f03b6d73ea24cc45d33c8d9598d4fb67dcf986d095c936953e4a22a73",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/476/",
+        "fetched_at": "2026-12-01T02:09:00.606439+00:00",
+        "sha256": "27ecc278fa3eb7d637f7124d7d294578c709ed4fe55fc6236f64150948a27400",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/478/",
+        "fetched_at": "2026-12-01T02:09:00.624903+00:00",
+        "sha256": "c46d12e192d3aa142a3b7a4cda652e3822f0848ca7fd309ecefa27f0e102089b",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/480/",
+        "fetched_at": "2026-12-01T02:09:00.690167+00:00",
+        "sha256": "d2e9c261fd8257978bc9455fbbdbb222f50e1c15b0db4a8db0268a4d70c0883d",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/479/",
+        "fetched_at": "2026-12-01T02:09:00.741918+00:00",
+        "sha256": "3f5348e28f8023255a8609932240e63c2bb5dfdd09ce7c343e0bc58a0c1f647d",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/477/",
+        "fetched_at": "2026-12-01T02:09:00.744337+00:00",
+        "sha256": "0c3edef22ba289b45ab950a1e1b49da80e66e51affb5217a058e40c5cdb9fa82",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/482/",
+        "fetched_at": "2026-12-01T02:09:00.839493+00:00",
+        "sha256": "5b12928392e300b55ee765500f1a0e9620e294b67197601ed2465457d6ac29d9",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/483/",
+        "fetched_at": "2026-12-01T02:09:00.892554+00:00",
+        "sha256": "33e875f2e9987b3cafcc953e5eff9222d3b6834fbe6f948fc9f4649f2a9b22cc",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/484/",
+        "fetched_at": "2026-12-01T02:09:00.968089+00:00",
+        "sha256": "d89109b18ea2b1e56f8c4afc0e91567f4a4d607e2234bbd692d2b4a5cd78ce9a",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/485/",
+        "fetched_at": "2026-12-01T02:09:01.005701+00:00",
+        "sha256": "9cdd03265a11445bfd9482b58aaecffe89f3cbb3b4709b765047d0f10baf80f8",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/486/",
+        "fetched_at": "2026-12-01T02:09:01.054095+00:00",
+        "sha256": "e388dbbd415cfd023c90d4ab87b4cc7e6ee7dcf16f8f66a53315a601f5227b7f",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/487/",
+        "fetched_at": "2026-12-01T02:09:01.095977+00:00",
+        "sha256": "cfb761d8bf99312fe58d9afd873c5ba143e9759c35b65cddc267d2c17d13e3c6",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/488/",
+        "fetched_at": "2026-12-01T02:09:01.179732+00:00",
+        "sha256": "ba0d207890bdbdb69030908fb374e46d09dcb492677c2c4812d677a3c9e33d63",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/489/",
+        "fetched_at": "2026-12-01T02:09:01.226730+00:00",
+        "sha256": "daada46fc159b759f7cc1cc3dafc81466b39fb8eb7e4261d35c09e200a256279",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/490/",
+        "fetched_at": "2026-12-01T02:09:01.255116+00:00",
+        "sha256": "49cf0cc805bed9c7cef1ad11305f7db671a1f3280a5fb84c48726bb94fd5b984",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/491/",
+        "fetched_at": "2026-12-01T02:09:01.296583+00:00",
+        "sha256": "6832b2b7f1209db80e616565bd1b37ab47fe2b041c8b66c00218a27088a1cbcb",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/493/",
+        "fetched_at": "2026-12-01T02:09:01.410790+00:00",
+        "sha256": "7fbdb103746a7577917564d31472163089d06441feac40ac87e0901802e832a1",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/558/",
+        "fetched_at": "2026-12-01T02:09:01.437874+00:00",
+        "sha256": "deb854e014181eb09a26bf827d91d2a38856f0c61a950244006f3afec83d1bc6",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/581/",
+        "fetched_at": "2026-12-01T02:09:01.459248+00:00",
+        "sha256": "4a66f9e42b9cf5cc939cbc79698f4c453da666e12dad707e2000016bc5457531",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/590/",
+        "fetched_at": "2026-12-01T02:09:01.497099+00:00",
+        "sha256": "79b5b13152f32778de60ce276eb08295d3dea54a417405e6cbbfe0a4b4587aef",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/112/",
+        "fetched_at": "2026-12-01T02:09:01.499691+00:00",
+        "sha256": "35c2aa9bbce6466d3f400260b7b5fd6b656b83603d4d4333b76a3a22a73d1daf",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/403/",
+        "fetched_at": "2026-12-01T02:09:01.597701+00:00",
+        "sha256": "55b744a2d1bd329d198b3709b34376bb82d2152f00865cc2e032385b26da6fca",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/147/",
+        "fetched_at": "2026-12-01T02:09:01.648791+00:00",
+        "sha256": "1627a3abb322fd84126ee3fe4e284cccd0aba5d601da12ea013ca127eb5c3712",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/401/",
+        "fetched_at": "2026-12-01T02:09:01.703507+00:00",
+        "sha256": "6bb6be0874ce00fca3501119db82e0131125a7d11e2c5d8edfb5454e1d6cbaf3",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/455/",
+        "fetched_at": "2026-12-01T02:09:01.763260+00:00",
+        "sha256": "8c9d50dce27d100d0f654dfcce74ff85d80628919fa1315809416e81b3e4ed72",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/496/",
+        "fetched_at": "2026-12-01T02:09:01.815296+00:00",
+        "sha256": "69838f6763cde43a3404d3a6dbb8e4d97a116b59c3d09816263fde93a866d685",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/495/",
+        "fetched_at": "2026-12-01T02:09:01.855159+00:00",
+        "sha256": "e20ab6fc7fcfd8da1b6a05f4491bf1e8002c670aa75c17c4e9d4cfb515ed03d5",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/494/",
+        "fetched_at": "2026-12-01T02:09:01.871821+00:00",
+        "sha256": "9021d202e5c3ca356156cb53782b58da009e4df9386872a23af21f35c8e73d95",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/497/",
+        "fetched_at": "2026-12-01T02:09:01.963784+00:00",
+        "sha256": "9cdb6bd7971acda067c62e9b4c6c0cb1fd317aca94aab9a7259d51ece2d40834",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/498/",
+        "fetched_at": "2026-12-01T02:09:02.027356+00:00",
+        "sha256": "37a8cf85b7ad6532813c29be1ab9d57821ba84122ef22d558037880f121e1728",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/500/",
+        "fetched_at": "2026-12-01T02:09:02.068989+00:00",
+        "sha256": "6f0d853047d884d3d763cd2abd7073ace5a38476626ea3d0cadaf6cceb004e9f",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/499/",
+        "fetched_at": "2026-12-01T02:09:02.088561+00:00",
+        "sha256": "6f4ac6f255746d88412a4dae7e0996c0bc98fbbd75f725ba43439cf975114a14",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/502/",
+        "fetched_at": "2026-12-01T02:09:02.097731+00:00",
+        "sha256": "15a159750d6af15550fb9f6317e6b0572a57b72d27d18f16d9e7f1ee87eecc0a",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/503/",
+        "fetched_at": "2026-12-01T02:09:02.273993+00:00",
+        "sha256": "542cadb685194f438bc3afc7b8e7ada86f5b3a3e34d2a41e66bdcfa69441cd20",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/505/",
+        "fetched_at": "2026-12-01T02:09:02.282046+00:00",
+        "sha256": "654a2eecf31940c49cddf2ed18f92080f891d6cc823cef764c03ab7187f83269",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/506/",
+        "fetched_at": "2026-12-01T02:09:02.314120+00:00",
+        "sha256": "01cbc0e544edc6d8f3049779847b592f88b35f55b8cd106be856f98debd2c6c4",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/507/",
+        "fetched_at": "2026-12-01T02:09:02.316334+00:00",
+        "sha256": "6e62d8c920247045ba29fc3e5d8b91f7b8e4a025039ff3c7a0b55762cc436cff",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/508/",
+        "fetched_at": "2026-12-01T02:09:02.485546+00:00",
+        "sha256": "2d6f2b81ba65aff837a814aff99002c352c924b8b0a851d1798cffe01d2ea3d2",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/510/",
+        "fetched_at": "2026-12-01T02:09:02.504168+00:00",
+        "sha256": "671e94609077a4137679c1a77dc826b4f66f44a0b4fe4b38d8361fd35a1243e3",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/509/",
+        "fetched_at": "2026-12-01T02:09:02.519784+00:00",
+        "sha256": "f6d02499e3044d7c08b57749eb85692978af1d6a9947eb0ffb181050302e2799",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/511/",
+        "fetched_at": "2026-12-01T02:09:02.528445+00:00",
+        "sha256": "1a9c9d789ad9bfe4d09e1e6a546f44288451b624735ad8028672ae4332404996",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/514/",
+        "fetched_at": "2026-12-01T02:09:02.716020+00:00",
+        "sha256": "e1f782519796aeef4cb00436b5c52c21b86f8039ce79da6504c6f2073975382f",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/515/",
+        "fetched_at": "2026-12-01T02:09:02.735554+00:00",
+        "sha256": "1ac5951f22c1e428cb825ac0a2fa466c0971f636d6ea28fad98141c462cd9ff3",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/512/",
+        "fetched_at": "2026-12-01T02:09:02.738912+00:00",
+        "sha256": "78c40c3145978a4a584b669c36fefb4ef978158a1e765919dc5e8dd638ccf9d0",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/513/",
+        "fetched_at": "2026-12-01T02:09:02.743808+00:00",
+        "sha256": "38e8ea94d28e761a92f53119af0ac2309773dbe21ffbce0b8aadb711e44de1a4",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/516/",
+        "fetched_at": "2026-12-01T02:09:02.913518+00:00",
+        "sha256": "0f211ea4e4406f07bdcf7cc2b8125112f2d3357fa174329f51e4522187c326cc",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/517/",
+        "fetched_at": "2026-12-01T02:09:02.944931+00:00",
+        "sha256": "85161ed365bbc9f68454b28786811fc7e2e19e8765e4d332aa3db6e167f8fba9",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/519/",
+        "fetched_at": "2026-12-01T02:09:02.976614+00:00",
+        "sha256": "afb5c65d0de5496385342af7f5fc321bc4fce9baa04c017adb4adda4adbbbc88",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/518/",
+        "fetched_at": "2026-12-01T02:09:02.978331+00:00",
+        "sha256": "84c24008cc658d12c81dcb7276acff55a6604d93c38525b91d896805b87d1614",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/520/",
+        "fetched_at": "2026-12-01T02:09:03.113447+00:00",
+        "sha256": "5e18db88820c4b0739888b90a573c9002609f5b105dd21adc7f8ba0c423d1771",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/521/",
+        "fetched_at": "2026-12-01T02:09:03.160653+00:00",
+        "sha256": "521d63fd0e1ff56ed25644cb66c9fcf458bb37b7812342baa9196974e87f365b",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/523/",
+        "fetched_at": "2026-12-01T02:09:03.178733+00:00",
+        "sha256": "ed93d190d4684f47d990ee372d75766e8cbc7ad585c28c98173c5ee061c51d50",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/522/",
+        "fetched_at": "2026-12-01T02:09:03.294264+00:00",
+        "sha256": "74d9f234dd0fa4c0d62dcb5751b75fda6427a4e025c637ffbc09c9c17ddf5f0a",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/524/",
+        "fetched_at": "2026-12-01T02:09:03.307565+00:00",
+        "sha256": "db3241a9d065de44fdc1b0f32381a842e57134baf06e6a7768b3e15ed554591f",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/525/",
+        "fetched_at": "2026-12-01T02:09:03.385199+00:00",
+        "sha256": "0f9205b6eef2341ae6d7f85a7adabeb5b3c76ca40478bfca2a7794808f9d9fd0",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/526/",
+        "fetched_at": "2026-12-01T02:09:03.388214+00:00",
+        "sha256": "0a0aaf5883624530680fbec084c9bcc2d0dbfebfa5951e2554440d80bd05bbf5",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/527/",
+        "fetched_at": "2026-12-01T02:09:03.499480+00:00",
+        "sha256": "621bd00f0d4f966d18b122a622e79bbc179e5957bd36117ba373ee0968a6291e",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/578/",
+        "fetched_at": "2026-12-01T02:09:03.579744+00:00",
+        "sha256": "6e64dac63719db295a5994be92961da14a5ccb12bda522038e2af30741a2a304",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/501/",
+        "fetched_at": "2026-12-01T02:09:03.669145+00:00",
+        "sha256": "90b24d4de4e0b747e4916eacb2d16f0cc05e340209ce288e551f2a4ccc47e6c8",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/601/",
+        "fetched_at": "2026-12-01T02:09:03.676700+00:00",
+        "sha256": "1898939ad108264d6d0a3681584da73212182f26f573aae0cbb0d0a4f211627d",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/528/",
+        "fetched_at": "2026-12-01T02:09:03.696684+00:00",
+        "sha256": "f983b3031bd086df2f5d40f536bcec40c6e2545acbc99d345ffd7fe45d74f68e",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/671/",
+        "fetched_at": "2026-12-01T02:09:03.697823+00:00",
+        "sha256": "1cf904a60bca44147711e23a592d60caad1f6d417a5a724258c3ab5418cb0aca",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/529/",
+        "fetched_at": "2026-12-01T02:09:03.755476+00:00",
+        "sha256": "3ec0c64288407e04602639dd00fa8db934b25470bac6b165fbfa6a2da49403b5",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/532/",
+        "fetched_at": "2026-12-01T02:09:03.804933+00:00",
+        "sha256": "94f761a11b5eb6d40bb692eb662dcb4479b3eee07c079c54c78dd757dea84626",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/530/",
+        "fetched_at": "2026-12-01T02:09:03.876053+00:00",
+        "sha256": "5c8e68a6ea4cd933a241826dee76543e877a28baf402080b3199c77e83c8ba4c",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/533/",
+        "fetched_at": "2026-12-01T02:09:03.887618+00:00",
+        "sha256": "08d062b391a8aca362cd72049a90a0586307e2e2d4fce148df92bdeb97d7ea71",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/531/",
+        "fetched_at": "2026-12-01T02:09:03.895836+00:00",
+        "sha256": "ba6db3b7ef543b62bdddde860c9c7cc2ce69e096f407c27826696742d92788c3",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/534/",
+        "fetched_at": "2026-12-01T02:09:04.027575+00:00",
+        "sha256": "c39c5c8f7ebfb1a589fe2b30c13249203b71eb04b3ea9ba7ac8b0b7d6d85097f",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/535/",
+        "fetched_at": "2026-12-01T02:09:04.103025+00:00",
+        "sha256": "c035acae4a0f8cac5456394d235c27527d0a70a61ff947291d6063064ee31ae2",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/536/",
+        "fetched_at": "2026-12-01T02:09:04.104155+00:00",
+        "sha256": "8e1432afeb38bc6033d2867f808ba3e984bc314e86646f6d0dcf126afee76db7",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/538/",
+        "fetched_at": "2026-12-01T02:09:04.226932+00:00",
+        "sha256": "9363c56df0ac2f16a6f2c241804f45d078584811f1955c5880beac22f8721f01",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/540/",
+        "fetched_at": "2026-12-01T02:09:04.354491+00:00",
+        "sha256": "8ae6f983fc872e9504de40b67aaa979858e6facc2ac455d1f5176770b6170eaa",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/539/",
+        "fetched_at": "2026-12-01T02:09:04.383549+00:00",
+        "sha256": "5931c4f580317b8606868b68999572bf5b6f66cdeab3006ad93143b5a38f28e9",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/541/",
+        "fetched_at": "2026-12-01T02:09:04.433552+00:00",
+        "sha256": "3d700807f6ad213f24cff4b9d33dc3c76dd325b33de95a6c956d21a4aba48ab6",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/542/",
+        "fetched_at": "2026-12-01T02:09:04.453285+00:00",
+        "sha256": "d00f177fc050901e508b0c7130e43ca84884f0a6490269e55e74cf24ad3bf92f",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/544/",
+        "fetched_at": "2026-12-01T02:09:04.547603+00:00",
+        "sha256": "032280333b100c28f4680f03e101289ccef9fd84616437e934e2a91d05b21b78",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/543/",
+        "fetched_at": "2026-12-01T02:09:04.597001+00:00",
+        "sha256": "744d69e6222e0acaa86718eebf74076292308266f9a50197001e1915a28b8531",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/545/",
+        "fetched_at": "2026-12-01T02:09:04.654469+00:00",
+        "sha256": "f6c74c6f89c77ef80fb6481cd349f5ec19ec65730dfd9f50537645cd82827954",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/546/",
+        "fetched_at": "2026-12-01T02:09:04.756413+00:00",
+        "sha256": "1252a4fb2f91ca83f820acbc7dd2063d1d997e2dde1bcf4e0e250f4cc58343e4",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/547/",
+        "fetched_at": "2026-12-01T02:09:04.791705+00:00",
+        "sha256": "7bedbd3fb36baf418141cf47beb34ae82d561d8fb6905bc19d5e714c437d0198",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/537/",
+        "fetched_at": "2026-12-01T02:09:04.823160+00:00",
+        "sha256": "be6b48f9fa32270ab0a5ff130ceb8cca1b7097c7e82f9f9c01203f239224b601",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/548/",
+        "fetched_at": "2026-12-01T02:09:04.864069+00:00",
+        "sha256": "249800a91b65a3e1001ab3478d44c314c1e733ec1cdf6cab9384771de6a6b47c",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/549/",
+        "fetched_at": "2026-12-01T02:09:04.952830+00:00",
+        "sha256": "0711e01587edd1c718260a1365c340b1077f9d7fd9f889a962fdef4f68ae491b",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/550/",
+        "fetched_at": "2026-12-01T02:09:04.991393+00:00",
+        "sha256": "1a7e001fee03eea1480a112d59890c6bf5f6efd92b96fa6dce135160f9091cd6",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/552/",
+        "fetched_at": "2026-12-01T02:09:05.060546+00:00",
+        "sha256": "6520f3df3ca1edce34ae8e3ef6e81a5f0e563485bccfc784a576bd9187718a18",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/551/",
+        "fetched_at": "2026-12-01T02:09:05.093789+00:00",
+        "sha256": "2f46ea23c0b4f6d9fa1d63427dddc02709cc05914ce73ff44bc7d46984c850b9",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/553/",
+        "fetched_at": "2026-12-01T02:09:05.152737+00:00",
+        "sha256": "c1e449aaf229f31ef6555d094513548f4e967a96aef82dbbf443e6841fb95104",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/612/",
+        "fetched_at": "2026-12-01T02:09:05.222147+00:00",
+        "sha256": "0fd7f2902fb76428b86985274cd25b85985420c98a6c9fb0a1b749adc5e720a4",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/613/",
+        "fetched_at": "2026-12-01T02:09:05.263382+00:00",
+        "sha256": "a675d2f38ec9939ce9272778fa0aa60336914bf6161f5129bd801530683b3016",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/646/",
+        "fetched_at": "2026-12-01T02:09:05.295680+00:00",
+        "sha256": "085c4a700ba14c94ae06912474a94a62f60b9932d6e4ff17c34659781001171a",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/668/",
+        "fetched_at": "2026-12-01T02:09:05.422462+00:00",
+        "sha256": "317c8aa055934492376876cfabb3e350435a6b58964acbbcaee16cc042813d58",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/673/",
+        "fetched_at": "2026-12-01T02:09:05.461232+00:00",
+        "sha256": "6927a02a5f5ac80270b6cc7391c2ef7e8a976b5f804b248499f5fcde951393e2",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/651/",
+        "fetched_at": "2026-12-01T02:09:05.502599+00:00",
+        "sha256": "a47971b86c2fd8c87d2165258c107c755f3c138994237d614f844bfc44e38cba",
+        "cache_hit": false
+      },
+      {
+        "url": "https://fantasy.premierleague.com/api/element-summary/675/",
+        "fetched_at": "2026-12-01T02:09:05.504198+00:00",
+        "sha256": "3389f7b5b9670ce4f26551f5c582546c3ce75682f2fb777ff7744f912400d634",
+        "cache_hit": false
+      },
+      {
+        "url": "https://raw.githubusercontent.com/vaastav/Fantasy-Premier-League/master/data/2023-24/gws/merged_gw.csv",
+        "fetched_at": "2026-12-01T02:09:06.072054+00:00",
+        "sha256": "e9c09c8856f1c86b4f920f46ddd5033af83409439dfda53be925df2a3e7c8a9e",
+        "cache_hit": false
+      },
+      {
+        "url": "https://raw.githubusercontent.com/vaastav/Fantasy-Premier-League/master/data/2023-24/players_raw.csv",
+        "fetched_at": "2026-12-01T02:09:06.488194+00:00",
+        "sha256": "43d8cf5efb3d901f2499558c40b392b7f0ee22afe28030f36266ad29024c63d9",
+        "cache_hit": false
+      },
+      {
+        "url": "https://raw.githubusercontent.com/vaastav/Fantasy-Premier-League/master/data/2023-24/teams.csv",
+        "fetched_at": "2026-12-01T02:09:06.653246+00:00",
+        "sha256": "7795f091ccea17fda0752cb07b935e1515b09a9d3f924147997cbf28139edd49",
+        "cache_hit": false
+      },
+      {
+        "url": "https://raw.githubusercontent.com/vaastav/Fantasy-Premier-League/master/data/2024-25/gws/merged_gw.csv",
+        "fetched_at": "2026-12-01T02:09:07.475942+00:00",
+        "sha256": "5bbbcba6353b4c72ad273adcc8e3aa451946a826564679788f45b1cb3325b84e",
+        "cache_hit": false
+      },
+      {
+        "url": "https://raw.githubusercontent.com/vaastav/Fantasy-Premier-League/master/data/2024-25/players_raw.csv",
+        "fetched_at": "2026-12-01T02:09:07.995711+00:00",
+        "sha256": "75686051b265cbe7755ac71213ecaad21b26ee1cc46a8bafbba19c39ce894b05",
+        "cache_hit": false
+      },
+      {
+        "url": "https://raw.githubusercontent.com/vaastav/Fantasy-Premier-League/master/data/2024-25/teams.csv",
+        "fetched_at": "2026-12-01T02:09:08.152769+00:00",
+        "sha256": "d10a6db8feca6db9e44a3ba50b15168396667ea387fee9235d6b211c7f598c3b",
+        "cache_hit": false
+      },
+      {
+        "url": "https://raw.githubusercontent.com/vaastav/Fantasy-Premier-League/master/data/2025-26/gws/merged_gw.csv",
+        "fetched_at": "2026-12-01T02:09:09.179784+00:00",
+        "sha256": "0d09f1f1cb1b5520ec8e2f25238aa652efe2a263d8ca7cb2b6538b27bf86727d",
+        "cache_hit": false
+      },
+      {
+        "url": "https://raw.githubusercontent.com/vaastav/Fantasy-Premier-League/master/data/2025-26/players_raw.csv",
+        "fetched_at": "2026-12-01T02:09:09.622567+00:00",
+        "sha256": "412ce0172016f8f98f25177dc6de9f3cd2a8ec7a6135f9aa638d7fdee784d67b",
+        "cache_hit": false
+      },
+      {
+        "url": "https://raw.githubusercontent.com/vaastav/Fantasy-Premier-League/master/data/2025-26/teams.csv",
+        "fetched_at": "2026-12-01T02:09:09.804685+00:00",
+        "sha256": "b29df099cb0ad25413e284e53116099b0e0496874f99743dbc0870d8241b46c5",
+        "cache_hit": false
+      },
+      {
+        "url": "https://raw.githubusercontent.com/vaastav/Fantasy-Premier-League/master/data/2025-26/cleaned_players.csv",
+        "fetched_at": "2026-12-01T02:09:10.609611+00:00",
+        "sha256": "ce7c1fffc4ebd22d44933f253bb61c51c492e74fac2e3d5fdc102318a9f32060",
+        "cache_hit": false
+      }
+    ],
+    "files": {
+      "players_2627.csv": {
+        "sha256": "ba3f02d67f912af0d059dc04f665530d0ed5527ce79e510974a01dc180ff2815",
+        "bytes": 444540
+      },
+      "teams_2627.csv": {
+        "sha256": "b6acb5eca2d80b166e8201289c85b4f524ea023d02c5a9a29834999b98df07a9",
+        "bytes": 1378
+      },
+      "fixtures_2627.csv": {
+        "sha256": "ddf446725abf13a6e82c61d8a9202fe0234e0549de73fdbcc99b2266c6957062",
+        "bytes": 390256
+      },
+      "gw_2026-27.csv": {
+        "sha256": "80849bcfc8a9cdcb1e1e56ff9ba0e717c0ce8bf42dd6c34e64bada6077241995",
+        "bytes": 1487622
+      },
+      "bootstrap.json": {
+        "sha256": "08f16436ca435e1f8e88da9b5c775587afeed650d28692fae6fb0f89b5f1d21a",
+        "bytes": 2542838
+      },
+      "gw_2023-24.csv": {
+        "sha256": "53a2608305584fafff55ea0b77c5eb9b5ca916b7fdac5d7133dd31e054cdd1b7",
+        "bytes": 5201122
+      },
+      "players_2023-24.csv": {
+        "sha256": "e6c813947b12da74af831fde000b192abd2b0c24b20c2ddd73949a0c522d755d",
+        "bytes": 309331
+      },
+      "teams_2023-24.csv": {
+        "sha256": "7795f091ccea17fda0752cb07b935e1515b09a9d3f924147997cbf28139edd49",
+        "bytes": 1715
+      },
+      "gw_2024-25.csv": {
+        "sha256": "1c46861a656c811c21da78d0e9962adfc26f1cac2bcf140f9cd035c9d6c60efb",
+        "bytes": 5252676
+      },
+      "players_2024-25.csv": {
+        "sha256": "75794cdfb8e07781b35119a377357e3b2f52762147dd8a01751cbdfd93226d1c",
+        "bytes": 341317
+      },
+      "teams_2024-25.csv": {
+        "sha256": "d10a6db8feca6db9e44a3ba50b15168396667ea387fee9235d6b211c7f598c3b",
+        "bytes": 1717
+      },
+      "gw_2025-26.csv": {
+        "sha256": "8dbbc324ea5efbdda975980ec7273b61cf785c473d37106e877af3aedc12ebef",
+        "bytes": 5649957
+      },
+      "players_2025-26.csv": {
+        "sha256": "3098429b72b1d320c0f73db63edb912364ffe953f348fdb4faf43efe718dc551",
+        "bytes": 379521
+      },
+      "teams_2025-26.csv": {
+        "sha256": "b29df099cb0ad25413e284e53116099b0e0496874f99743dbc0870d8241b46c5",
+        "bytes": 1744
+      },
+      "cleaned_2526.csv": {
+        "sha256": "0ac66b5f6e951670275eb5f708a65a7dbf3a6d42303c5d34efbdaff21999d42f",
+        "bytes": 63257
+      }
+    }
+  },
+  "model": "v0.5-ensemble",
+  "season": "2026-27",
+  "gameweeks": [
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+  ],
+  "history_cutoff": "2026-12-01T02:09:11.501032+00:00",
+  "training_rows": 94666,
+  "current_history_rows": 7911,
+  "current_history_latest_gw": 12,
+  "stable_code_coverage_training": 1.0,
+  "stable_code_coverage_current": 1.0,
+  "minutes_model": {
+    "base_rows": 160769,
+    "calibration_rows": 2691,
+    "purged_overlap_rows": 0,
+    "calibration_applied": true,
+    "calibration_reason": "temporal holdout temperature and class intercepts",
+    "calibration_start": "2026-10-31T11:00:00+00:00",
+    "base_latest_completion": "2026-10-25T18:30:00+00:00",
+    "training_lead_days_range": [
+      0.0,
+      53.958333333333336
+    ],
+    "start_supported": true,
+    "class_counts_base": [
+      96422,
+      20393,
+      43954
+    ],
+    "calibration_metrics_scope": "calibrator fitting data; not independent test performance",
+    "raw_log_loss": 0.4886265976035823,
+    "raw_brier": 0.2743478783054585,
+    "calibrated_log_loss": 0.4842533166359249,
+    "calibrated_brier": 0.2730084220574308,
+    "calibration_minutes_mae": 12.889312634743613
+  },
+  "minutes_training_rows": 163460,
+  "availability_policy": "base",
+  "availability_overrides": null,
+  "availability_assumption": "Dated fixture return scenarios cap learned P(appearance); conservative fusion, not calibrated medical recovery probabilities.",
+  "dgw_probability_assumption": "No-appearance and at-least-one60 probabilities assume independent fixtures; expected minutes and points add without that assumption.",
+  "future_assumptions": "Current prices and clubs held fixed; future forecasts do not update rolling history.",
+  "historical_limitations": "Earliest kickoff proxy where event deadlines unavailable; 2h completion margin. Historical prices/status snapshots and rule-equivalent targets are not reconstructed.",
+  "historical_strength_features": "Removed due to incompatible API scales and unknown snapshot timing.",
+  "minutes_coherence": {
+    "model_scope": "marginal player probabilities; no jointly constrained team rotation model",
+    "club_fixtures_checked": 120,
+    "over_budget_club_fixtures": 30,
+    "over_budget_rows": [
+      {
+        "team_id": 2,
+        "fixture": 121,
+        "expected_minutes": 996.6380191850521,
+        "expected_starts": 11.03476084787481
+      },
+      {
+        "team_id": 2,
+        "fixture": 131,
+        "expected_minutes": 1006.0315792574614,
+        "expected_starts": 11.276983067596033
+      },
+      {
+        "team_id": 2,
+        "fixture": 143,
+        "expected_minutes": 1001.2356878243445,
+        "expected_starts": 11.010874364126401
+      },
+      {
+        "team_id": 3,
+        "fixture": 132,
+        "expected_minutes": 1011.3226378032799,
+        "expected_starts": 11.103942581934803
+      },
+      {
+        "team_id": 3,
+        "fixture": 141,
+        "expected_minutes": 1003.6908557310217,
+        "expected_starts": 10.870102799420986
+      },
+      {
+        "team_id": 4,
+        "fixture": 133,
+        "expected_minutes": 984.267373465372,
+        "expected_starts": 11.200795594926586
+      },
+      {
+        "team_id": 4,
+        "fixture": 145,
+        "expected_minutes": 991.9224083780825,
+        "expected_starts": 11.172888785270263
+      },
+      {
+        "team_id": 4,
+        "fixture": 153,
+        "expected_minutes": 987.6621912704892,
+        "expected_starts": 11.125987885037524
+      },
+      {
+        "team_id": 5,
+        "fixture": 139,
+        "expected_minutes": 1019.2480327359415,
+        "expected_starts": 11.204531463215952
+      },
+      {
+        "team_id": 5,
+        "fixture": 142,
+        "expected_minutes": 1020.2565952457323,
+        "expected_starts": 11.039210630291608
+      },
+      {
+        "team_id": 5,
+        "fixture": 154,
+        "expected_minutes": 1005.2155376771105,
+        "expected_starts": 10.838442050819342
+      },
+      {
+        "team_id": 9,
+        "fixture": 142,
+        "expected_minutes": 1013.2652876350425,
+        "expected_starts": 11.116486618313663
+      },
+      {
+        "team_id": 13,
+        "fixture": 136,
+        "expected_minutes": 1004.4522270168859,
+        "expected_starts": 11.244311612330378
+      },
+      {
+        "team_id": 13,
+        "fixture": 148,
+        "expected_minutes": 998.938251071413,
+        "expected_starts": 11.127038800749714
+      },
+      {
+        "team_id": 13,
+        "fixture": 156,
+        "expected_minutes": 988.8850013519252,
+        "expected_starts": 11.002469102504438
+      },
+      {
+        "team_id": 14,
+        "fixture": 127,
+        "expected_minutes": 1004.021769379671,
+        "expected_starts": 11.192728928370267
+      },
+      {
+        "team_id": 14,
+        "fixture": 134,
+        "expected_minutes": 993.2219527204514,
+        "expected_starts": 11.307632150022496
+      },
+      {
+        "team_id": 14,
+        "fixture": 148,
+        "expected_minutes": 1003.9122289892309,
+        "expected_starts": 11.14055460360533
+      },
+      {
+        "team_id": 15,
+        "fixture": 128,
+        "expected_minutes": 1049.4034889163859,
+        "expected_starts": 11.573224079926485
+      },
+      {
+        "team_id": 15,
+        "fixture": 133,
+        "expected_minutes": 1055.8269947362305,
+        "expected_starts": 11.827123289653422
+      },
+      {
+        "team_id": 15,
+        "fixture": 149,
+        "expected_minutes": 1075.378433084242,
+        "expected_starts": 11.890533337990009
+      },
+      {
+        "team_id": 15,
+        "fixture": 158,
+        "expected_minutes": 1057.2908960279378,
+        "expected_starts": 11.694392058221425
+      },
+      {
+        "team_id": 15,
+        "fixture": 169,
+        "expected_minutes": 1032.1513926883379,
+        "expected_starts": 11.513300838815487
+      },
+      {
+        "team_id": 15,
+        "fixture": 174,
+        "expected_minutes": 1028.5686989499247,
+        "expected_starts": 11.509590608508116
+      },
+      {
+        "team_id": 16,
+        "fixture": 137,
+        "expected_minutes": 982.2829043604573,
+        "expected_starts": 11.219752572409924
+      },
+      {
+        "team_id": 16,
+        "fixture": 144,
+        "expected_minutes": 966.585472691835,
+        "expected_starts": 11.031740975762608
+      },
+      {
+        "team_id": 19,
+        "fixture": 130,
+        "expected_minutes": 1020.7973256437596,
+        "expected_starts": 10.991401686284878
+      },
+      {
+        "team_id": 19,
+        "fixture": 140,
+        "expected_minutes": 1006.3197826253713,
+        "expected_starts": 11.059720927490833
+      },
+      {
+        "team_id": 19,
+        "fixture": 146,
+        "expected_minutes": 1022.7490520967111,
+        "expected_starts": 11.112905937159397
+      },
+      {
+        "team_id": 19,
+        "fixture": 157,
+        "expected_minutes": 997.2699950928281,
+        "expected_starts": 10.900130148669122
+      }
+    ],
+    "calendar_scope": "Premier League only; cup and international congestion unavailable"
+  }
+}
