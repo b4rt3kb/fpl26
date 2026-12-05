@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-04T19:08:26.025398+00:00",
+  "generated_utc": "2026-12-05T10:46:22.071920+00:00",
   "season": "2026-27",
   "gameweek": 14,
   "gameweeks": [
@@ -14,11 +14,101 @@
   "deadline": "2026-12-05T11:00:00Z",
   "deadline_local": "2026-12-05 12:00 CET",
   "model": "v0.5-ensemble",
-  "forecast_generated_utc": "2026-12-04T19:07:11.078843+00:00",
+  "forecast_generated_utc": "2026-12-05T10:45:10.379287+00:00",
   "public_state_event": 13,
-  "public_state_fetched_utc": "2026-12-04T19:07:11.860076+00:00",
+  "public_state_fetched_utc": "2026-12-05T10:45:11.073552+00:00",
   "hold_until_next_gameweek": false,
   "transfers": [
+    {
+      "out": {
+        "id": 250,
+        "name": "Leno",
+        "position": "GK",
+        "price": 4.5,
+        "selling_price": 4.5
+      },
+      "in": {
+        "id": 497,
+        "name": "Dubravka",
+        "position": "GK",
+        "price": 3.8
+      }
+    },
+    {
+      "out": {
+        "id": 112,
+        "name": "Van Hecke",
+        "position": "DEF",
+        "price": 5.3,
+        "selling_price": 5.1
+      },
+      "in": {
+        "id": 60,
+        "name": "Hill",
+        "position": "DEF",
+        "price": 5.8
+      }
+    },
+    {
+      "out": {
+        "id": 113,
+        "name": "F.Kadıoğlu",
+        "position": "DEF",
+        "price": 4.3,
+        "selling_price": 4.3
+      },
+      "in": {
+        "id": 259,
+        "name": "Diop",
+        "position": "DEF",
+        "price": 3.8
+      }
+    },
+    {
+      "out": {
+        "id": 469,
+        "name": "N.Williams",
+        "position": "DEF",
+        "price": 4.8,
+        "selling_price": 4.8
+      },
+      "in": {
+        "id": 449,
+        "name": "Hall",
+        "position": "DEF",
+        "price": 5.1
+      }
+    },
+    {
+      "out": {
+        "id": 40,
+        "name": "Rogers",
+        "position": "MID",
+        "price": 8.1,
+        "selling_price": 7.8
+      },
+      "in": {
+        "id": 124,
+        "name": "Groß",
+        "position": "MID",
+        "price": 6.4
+      }
+    },
+    {
+      "out": {
+        "id": 210,
+        "name": "Wharton",
+        "position": "MID",
+        "price": 5.3,
+        "selling_price": 5.3
+      },
+      "in": {
+        "id": 366,
+        "name": "Wirtz",
+        "position": "MID",
+        "price": 7.9
+      }
+    },
     {
       "out": {
         "id": 400,
@@ -28,17 +118,47 @@
         "selling_price": 7.5
       },
       "in": {
-        "id": 366,
-        "name": "Wirtz",
+        "id": 453,
+        "name": "Barnes",
         "position": "MID",
-        "price": 7.8
+        "price": 6.3
+      }
+    },
+    {
+      "out": {
+        "id": 166,
+        "name": "N.Jackson",
+        "position": "FWD",
+        "price": 7.2,
+        "selling_price": 7.1
+      },
+      "in": {
+        "id": 79,
+        "name": "Evanilson",
+        "position": "FWD",
+        "price": 6.8
+      }
+    },
+    {
+      "out": {
+        "id": 321,
+        "name": "Walle Egeli",
+        "position": "FWD",
+        "price": 4.3,
+        "selling_price": 4.3
+      },
+      "in": {
+        "id": 295,
+        "name": "McBurnie",
+        "position": "FWD",
+        "price": 5.6
       }
     }
   ],
-  "chip": "3xc",
+  "chip": "wildcard",
   "hit_cost": 0,
   "bank_before": 0.9,
-  "bank_after": 0.6,
+  "bank_after": 0.1,
   "free_transfers_before": 2,
   "free_transfers_next": 2,
   "starting_xi": [
@@ -58,19 +178,13 @@
       "id": 4,
       "name": "Gabriel",
       "position": "DEF",
-      "price": 8.1
+      "price": 8.2
     },
     {
-      "id": 469,
-      "name": "N.Williams",
+      "id": 60,
+      "name": "Hill",
       "position": "DEF",
-      "price": 4.8
-    },
-    {
-      "id": 112,
-      "name": "Van Hecke",
-      "position": "DEF",
-      "price": 5.3
+      "price": 5.8
     },
     {
       "id": 426,
@@ -79,34 +193,40 @@
       "price": 11.6
     },
     {
+      "id": 453,
+      "name": "Barnes",
+      "position": "MID",
+      "price": 6.3
+    },
+    {
       "id": 480,
       "name": "Gibbs-White",
       "position": "MID",
       "price": 7.9
     },
     {
-      "id": 40,
-      "name": "Rogers",
+      "id": 124,
+      "name": "Groß",
       "position": "MID",
-      "price": 8.1
+      "price": 6.4
     },
     {
       "id": 366,
       "name": "Wirtz",
       "position": "MID",
-      "price": 7.8
+      "price": 7.9
+    },
+    {
+      "id": 79,
+      "name": "Evanilson",
+      "position": "FWD",
+      "price": 6.8
     },
     {
       "id": 379,
       "name": "Isak",
       "position": "FWD",
       "price": 9.5
-    },
-    {
-      "id": 166,
-      "name": "N.Jackson",
-      "position": "FWD",
-      "price": 7.2
     }
   ],
   "captain": {
@@ -116,40 +236,40 @@
     "price": 11.6
   },
   "vice_captain": {
-    "id": 480,
-    "name": "Gibbs-White",
+    "id": 366,
+    "name": "Wirtz",
     "position": "MID",
     "price": 7.9
   },
   "bench": [
     {
-      "id": 250,
-      "name": "Leno",
+      "id": 497,
+      "name": "Dubravka",
       "position": "GK",
-      "price": 4.5,
+      "price": 3.8,
       "order": 0
     },
     {
-      "id": 210,
-      "name": "Wharton",
-      "position": "MID",
-      "price": 5.3,
+      "id": 449,
+      "name": "Hall",
+      "position": "DEF",
+      "price": 5.1,
       "order": 1
     },
     {
-      "id": 113,
-      "name": "F.Kadıoğlu",
+      "id": 259,
+      "name": "Diop",
       "position": "DEF",
-      "price": 4.3,
+      "price": 3.8,
       "order": 2
     },
     {
-      "id": 321,
-      "name": "Walle Egeli",
+      "id": 295,
+      "name": "McBurnie",
       "position": "FWD",
-      "price": 4.3,
+      "price": 5.6,
       "order": 3
     }
   ],
-  "expected_net_points": 65.9
+  "expected_net_points": 61.48
 }
