@@ -1,0 +1,16 @@
+element,name,position,role,bench_order,is_captain,is_vice_captain,price
+1,Raya,GK,XI,,False,False,6.2
+115,De Cuyper,DEF,XI,,False,False,5.7
+4,Gabriel,DEF,XI,,True,False,8.3
+60,Hill,DEF,XI,,False,False,5.9
+566,Silva,DEF,XI,,False,False,5.2
+480,Gibbs-White,MID,XI,,False,False,8.0
+124,Groß,MID,XI,,False,False,6.3
+40,Rogers,MID,XI,,False,False,8.0
+366,Wirtz,MID,XI,,False,False,8.1
+15,Ødegaard,MID,XI,,False,False,6.7
+411,Haaland,FWD,XI,,False,True,15.8
+57,Petrović,GK,bench,0,False,False,4.5
+539,O'Nien,DEF,bench,1,False,False,3.9
+321,Walle Egeli,FWD,bench,2,False,False,4.3
+651,J.Angulo,FWD,bench,3,False,False,4.4

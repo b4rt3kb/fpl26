@@ -1,0 +1,260 @@
+{
+  "schema_version": 1,
+  "generated_utc": "2026-12-18T13:57:28.689486+00:00",
+  "season": "2026-27",
+  "gameweek": 16,
+  "gameweeks": [
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+  ],
+  "deadline": "2026-12-19T11:00:00Z",
+  "deadline_local": "2026-12-19 12:00 CET",
+  "model": "v0.5-ensemble",
+  "forecast_generated_utc": "2026-12-18T13:56:22.790308+00:00",
+  "public_state_event": 15,
+  "public_state_fetched_utc": "2026-12-18T13:56:23.388004+00:00",
+  "hold_until_next_gameweek": false,
+  "transfers": [
+    {
+      "out": {
+        "id": 250,
+        "name": "Leno",
+        "position": "GK",
+        "price": 4.5,
+        "selling_price": 4.5
+      },
+      "in": {
+        "id": 57,
+        "name": "Petrović",
+        "position": "GK",
+        "price": 4.5
+      }
+    },
+    {
+      "out": {
+        "id": 112,
+        "name": "Van Hecke",
+        "position": "DEF",
+        "price": 5.3,
+        "selling_price": 5.1
+      },
+      "in": {
+        "id": 60,
+        "name": "Hill",
+        "position": "DEF",
+        "price": 5.9
+      }
+    },
+    {
+      "out": {
+        "id": 469,
+        "name": "N.Williams",
+        "position": "DEF",
+        "price": 4.8,
+        "selling_price": 4.8
+      },
+      "in": {
+        "id": 539,
+        "name": "O'Nien",
+        "position": "DEF",
+        "price": 3.9
+      }
+    },
+    {
+      "out": {
+        "id": 534,
+        "name": "Hume",
+        "position": "DEF",
+        "price": 4.1,
+        "selling_price": 4.1
+      },
+      "in": {
+        "id": 566,
+        "name": "Silva",
+        "position": "DEF",
+        "price": 5.2
+      }
+    },
+    {
+      "out": {
+        "id": 210,
+        "name": "Wharton",
+        "position": "MID",
+        "price": 5.3,
+        "selling_price": 5.3
+      },
+      "in": {
+        "id": 15,
+        "name": "Ødegaard",
+        "position": "MID",
+        "price": 6.7
+      }
+    },
+    {
+      "out": {
+        "id": 426,
+        "name": "B.Fernandes",
+        "position": "MID",
+        "price": 11.7,
+        "selling_price": 11.7
+      },
+      "in": {
+        "id": 124,
+        "name": "Groß",
+        "position": "MID",
+        "price": 6.3
+      }
+    },
+    {
+      "out": {
+        "id": 79,
+        "name": "Evanilson",
+        "position": "FWD",
+        "price": 6.7,
+        "selling_price": 6.7
+      },
+      "in": {
+        "id": 411,
+        "name": "Haaland",
+        "position": "FWD",
+        "price": 15.8
+      }
+    },
+    {
+      "out": {
+        "id": 379,
+        "name": "Isak",
+        "position": "FWD",
+        "price": 9.3,
+        "selling_price": 9.3
+      },
+      "in": {
+        "id": 651,
+        "name": "J.Angulo",
+        "position": "FWD",
+        "price": 4.4
+      }
+    }
+  ],
+  "chip": "freehit",
+  "hit_cost": 0,
+  "bank_before": 1.2,
+  "bank_after": 1.2,
+  "free_transfers_before": 1,
+  "free_transfers_next": 1,
+  "starting_xi": [
+    {
+      "id": 1,
+      "name": "Raya",
+      "position": "GK",
+      "price": 6.2
+    },
+    {
+      "id": 115,
+      "name": "De Cuyper",
+      "position": "DEF",
+      "price": 5.7
+    },
+    {
+      "id": 4,
+      "name": "Gabriel",
+      "position": "DEF",
+      "price": 8.3
+    },
+    {
+      "id": 60,
+      "name": "Hill",
+      "position": "DEF",
+      "price": 5.9
+    },
+    {
+      "id": 566,
+      "name": "Silva",
+      "position": "DEF",
+      "price": 5.2
+    },
+    {
+      "id": 480,
+      "name": "Gibbs-White",
+      "position": "MID",
+      "price": 8.0
+    },
+    {
+      "id": 124,
+      "name": "Groß",
+      "position": "MID",
+      "price": 6.3
+    },
+    {
+      "id": 40,
+      "name": "Rogers",
+      "position": "MID",
+      "price": 8.0
+    },
+    {
+      "id": 366,
+      "name": "Wirtz",
+      "position": "MID",
+      "price": 8.1
+    },
+    {
+      "id": 15,
+      "name": "Ødegaard",
+      "position": "MID",
+      "price": 6.7
+    },
+    {
+      "id": 411,
+      "name": "Haaland",
+      "position": "FWD",
+      "price": 15.8
+    }
+  ],
+  "captain": {
+    "id": 4,
+    "name": "Gabriel",
+    "position": "DEF",
+    "price": 8.3
+  },
+  "vice_captain": {
+    "id": 411,
+    "name": "Haaland",
+    "position": "FWD",
+    "price": 15.8
+  },
+  "bench": [
+    {
+      "id": 57,
+      "name": "Petrović",
+      "position": "GK",
+      "price": 4.5,
+      "order": 0
+    },
+    {
+      "id": 539,
+      "name": "O'Nien",
+      "position": "DEF",
+      "price": 3.9,
+      "order": 1
+    },
+    {
+      "id": 321,
+      "name": "Walle Egeli",
+      "position": "FWD",
+      "price": 4.3,
+      "order": 2
+    },
+    {
+      "id": 651,
+      "name": "J.Angulo",
+      "position": "FWD",
+      "price": 4.4,
+      "order": 3
+    }
+  ],
+  "expected_net_points": 60.88
+}
