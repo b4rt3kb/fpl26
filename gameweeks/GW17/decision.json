@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-12-25T17:50:27.691115+00:00",
+  "generated_utc": "2026-12-26T10:06:18.124478+00:00",
   "season": "2026-27",
   "gameweek": 17,
   "gameweeks": [
@@ -14,86 +14,11 @@
   "deadline": "2026-12-26T11:00:00Z",
   "deadline_local": "2026-12-26 12:00 CET",
   "model": "v0.5-ensemble",
-  "forecast_generated_utc": "2026-12-25T17:49:14.813219+00:00",
+  "forecast_generated_utc": "2026-12-26T10:04:58.412599+00:00",
   "public_state_event": 16,
-  "public_state_fetched_utc": "2026-12-25T17:49:15.391788+00:00",
+  "public_state_fetched_utc": "2026-12-26T10:04:59.176464+00:00",
   "hold_until_next_gameweek": false,
   "transfers": [
-    {
-      "out": {
-        "id": 1,
-        "name": "Raya",
-        "position": "GK",
-        "price": 6.2,
-        "selling_price": 6.1
-      },
-      "in": {
-        "id": 57,
-        "name": "Petrović",
-        "position": "GK",
-        "price": 4.5
-      }
-    },
-    {
-      "out": {
-        "id": 250,
-        "name": "Leno",
-        "position": "GK",
-        "price": 4.5,
-        "selling_price": 4.5
-      },
-      "in": {
-        "id": 529,
-        "name": "Roefs",
-        "position": "GK",
-        "price": 4.8
-      }
-    },
-    {
-      "out": {
-        "id": 112,
-        "name": "Van Hecke",
-        "position": "DEF",
-        "price": 5.2,
-        "selling_price": 5.0
-      },
-      "in": {
-        "id": 445,
-        "name": "Thiaw",
-        "position": "DEF",
-        "price": 4.9
-      }
-    },
-    {
-      "out": {
-        "id": 469,
-        "name": "N.Williams",
-        "position": "DEF",
-        "price": 4.8,
-        "selling_price": 4.8
-      },
-      "in": {
-        "id": 533,
-        "name": "Mukiele",
-        "position": "DEF",
-        "price": 5.3
-      }
-    },
-    {
-      "out": {
-        "id": 40,
-        "name": "Rogers",
-        "position": "MID",
-        "price": 8.0,
-        "selling_price": 7.7
-      },
-      "in": {
-        "id": 124,
-        "name": "Groß",
-        "position": "MID",
-        "price": 6.4
-      }
-    },
     {
       "out": {
         "id": 210,
@@ -103,25 +28,10 @@
         "selling_price": 5.2
       },
       "in": {
-        "id": 427,
-        "name": "Mbeumo",
+        "id": 124,
+        "name": "Groß",
         "position": "MID",
-        "price": 7.5
-      }
-    },
-    {
-      "out": {
-        "id": 79,
-        "name": "Evanilson",
-        "position": "FWD",
-        "price": 6.7,
-        "selling_price": 6.7
-      },
-      "in": {
-        "id": 166,
-        "name": "N.Jackson",
-        "position": "FWD",
-        "price": 7.0
+        "price": 6.4
       }
     },
     {
@@ -133,25 +43,25 @@
         "selling_price": 9.2
       },
       "in": {
-        "id": 272,
-        "name": "Kusi-Asare",
+        "id": 166,
+        "name": "N.Jackson",
         "position": "FWD",
-        "price": 4.2
+        "price": 7.0
       }
     }
   ],
-  "chip": "wildcard",
+  "chip": null,
   "hit_cost": 0,
   "bank_before": 1.2,
-  "bank_after": 5.8,
+  "bank_after": 2.2,
   "free_transfers_before": 2,
-  "free_transfers_next": 2,
+  "free_transfers_next": 1,
   "starting_xi": [
     {
-      "id": 529,
-      "name": "Roefs",
+      "id": 1,
+      "name": "Raya",
       "position": "GK",
-      "price": 4.8
+      "price": 6.2
     },
     {
       "id": 115,
@@ -172,10 +82,10 @@
       "price": 4.1
     },
     {
-      "id": 533,
-      "name": "Mukiele",
+      "id": 112,
+      "name": "Van Hecke",
       "position": "DEF",
-      "price": 5.3
+      "price": 5.2
     },
     {
       "id": 426,
@@ -196,10 +106,10 @@
       "price": 6.4
     },
     {
-      "id": 427,
-      "name": "Mbeumo",
+      "id": 40,
+      "name": "Rogers",
       "position": "MID",
-      "price": 7.5
+      "price": 8.0
     },
     {
       "id": 366,
@@ -221,31 +131,31 @@
     "price": 11.7
   },
   "vice_captain": {
-    "id": 480,
-    "name": "Gibbs-White",
-    "position": "MID",
-    "price": 8.0
+    "id": 115,
+    "name": "De Cuyper",
+    "position": "DEF",
+    "price": 5.8
   },
   "bench": [
     {
-      "id": 57,
-      "name": "Petrović",
+      "id": 250,
+      "name": "Leno",
       "position": "GK",
       "price": 4.5,
       "order": 0
     },
     {
-      "id": 445,
-      "name": "Thiaw",
-      "position": "DEF",
-      "price": 4.9,
+      "id": 79,
+      "name": "Evanilson",
+      "position": "FWD",
+      "price": 6.7,
       "order": 1
     },
     {
-      "id": 272,
-      "name": "Kusi-Asare",
-      "position": "FWD",
-      "price": 4.2,
+      "id": 469,
+      "name": "N.Williams",
+      "position": "DEF",
+      "price": 4.8,
       "order": 2
     },
     {
@@ -256,5 +166,5 @@
       "order": 3
     }
   ],
-  "expected_net_points": 59.76
+  "expected_net_points": 58.49
 }

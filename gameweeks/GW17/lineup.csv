@@ -1,16 +1,16 @@
 element,name,position,role,bench_order,is_captain,is_vice_captain,price
-529,Roefs,GK,XI,,False,False,4.8
-115,De Cuyper,DEF,XI,,False,False,5.8
+1,Raya,GK,XI,,False,False,6.2
+115,De Cuyper,DEF,XI,,False,True,5.8
 4,Gabriel,DEF,XI,,False,False,8.3
 534,Hume,DEF,XI,,False,False,4.1
-533,Mukiele,DEF,XI,,False,False,5.3
+112,Van Hecke,DEF,XI,,False,False,5.2
 426,B.Fernandes,MID,XI,,True,False,11.7
-480,Gibbs-White,MID,XI,,False,True,8.0
+480,Gibbs-White,MID,XI,,False,False,8.0
 124,Groß,MID,XI,,False,False,6.4
-427,Mbeumo,MID,XI,,False,False,7.5
+40,Rogers,MID,XI,,False,False,8.0
 366,Wirtz,MID,XI,,False,False,8.1
 166,N.Jackson,FWD,XI,,False,False,7.0
-57,Petrović,GK,bench,0,False,False,4.5
-445,Thiaw,DEF,bench,1,False,False,4.9
-272,Kusi-Asare,FWD,bench,2,False,False,4.2
+250,Leno,GK,bench,0,False,False,4.5
+79,Evanilson,FWD,bench,1,False,False,6.7
+469,N.Williams,DEF,bench,2,False,False,4.8
 321,Walle Egeli,FWD,bench,3,False,False,4.3
