@@ -1,0 +1,16 @@
+element,name,position,role,bench_order,is_captain,is_vice_captain,price
+250,Leno,GK,XI,,False,False,4.5
+4,Gabriel,DEF,XI,,False,True,8.4
+60,Hill,DEF,XI,,False,False,6.0
+85,Van den Berg,DEF,XI,,False,False,4.9
+480,Gibbs-White,MID,XI,,False,False,7.9
+53,Manzambi,MID,XI,,False,False,6.3
+156,Neto,MID,XI,,False,False,6.6
+40,Rogers,MID,XI,,False,False,8.1
+15,Ødegaard,MID,XI,,False,False,6.8
+411,Haaland,FWD,XI,,True,False,15.9
+166,N.Jackson,FWD,XI,,False,False,7.0
+57,Petrović,GK,bench,0,False,False,4.5
+112,Van Hecke,DEF,bench,1,False,False,5.1
+259,Diop,DEF,bench,2,False,False,3.8
+272,Kusi-Asare,FWD,bench,3,False,False,4.2
